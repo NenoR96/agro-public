@@ -205,6 +205,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .nav-group {
   position:relative
 }
+.nav-group:not([open]) > .nav-dropdown,
+.mobile-nav:not([open]) > nav {
+  display:none;
+}
 .nav-group summary {
   display:flex;
   align-items:center;
@@ -1423,6 +1427,17 @@ p { color:var(--ink); }
  .masthead { padding-block:16px; }
  .masthead-side { justify-content:space-between; border-top:1px solid var(--line); padding-top:10px; }
  .classic-nav .mobile-nav>nav { max-height:none; overflow:visible; }
+ .classic-nav .mobile-nav nav>a,
+ .classic-nav .mobile-nav .nav-group>summary {
+  font-size:1rem;
+  font-weight:500;
+  line-height:1.5;
+  min-height:48px;
+  padding:12px 8px;
+  text-align:left;
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+ }
  .classic-nav .mobile-nav .nav-dropdown { width:100%; border-radius:8px; }
  .classic-home { padding-block:20px 40px; }
  .home-columns { padding:20px; }
