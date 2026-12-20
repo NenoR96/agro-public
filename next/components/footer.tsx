@@ -1,0 +1,7 @@
+import Image from 'next/image';
+import type {Locale} from '@/lib/routes';
+import type {Content} from '@/lib/content';
+const partners=[{"href":"https://dgroups.org/paepard","img":"paepard.png"},{"href":"https://sibforms.com/serve/MUIEAEwyA4tpgPIhJ3Voechjj-ADVkCfeOwoQAO_KflZW0Zrq1A6H2NwGrqWH2TCqUx9BkeqS9Os2H8nF3qpqUl4XZ8d2PbixXTz4jIoG4hd3OkALYr-U3rbfSv1c0_JUJrgXuhYycyh8yTrBsOHoulvUgmdvkhuT49k3xwy_8-Csy3ZG1NuclYuNLijyv17A6Y2chYe4128nCUs","img":"logo_een.jpg"},{"href":"http://conferenceineurope.net/","img":"conf-europe.png"},{"href":"https://conferencealerts.co.in/","img":"conf-alerts.png"},{"href":"https://internationalconferencealerts.com/","img":"international-conf-alerts.png"},{"href":"https://allconferencealert.net/","img":"all-conf-alert.png"}];
+export function Footer({content:c}:{locale:Locale;content:Content}) {
+ return <footer className="classic-footer"><div className="container partner-groups">{[partners.slice(0,2),partners.slice(2)].map((group,i)=><section key={i}><h2>{i===0?c.navigation.footer.text1:c.navigation.footer.text2}</h2><div className={`partner-logos${i===1?' media-partners':''}`}>{group.map(partner=><a href={partner.href} key={partner.img}><Image src={'/assets/images/partners/'+partner.img} alt={partner.img.replace(/\.(png|jpg)$/,'').replaceAll('-',' ')} width={150} height={80}/></a>)}</div></section>)}</div><p>&copy; 2026 Agrosym - Jahorina<br/>All Rights Reserved.</p></footer>;
+}

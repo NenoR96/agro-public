@@ -1,0 +1,2006 @@
+{
+  "navigation": {
+    "main": [
+      "Home",
+      "Symposium Venue",
+      "About Agrosym",
+      "Important Information",
+      "Archive",
+      "Contact"
+    ],
+    "about": [
+      "About Agrosym",
+      "Topics",
+      "Organizers",
+      "Committees",
+      "Keynote Speakers",
+      "Programme"
+    ],
+    "important": [
+      "Online Registration",
+      "Call for Papers",
+      "Important Dates",
+      "Registration Fee",
+      "Accomodation",
+      "Instructions for authors"
+    ],
+    "subNav": {
+      "notice": "Important Notice"
+    },
+    "header": {
+      "heading": "XVII International Agriculture Symposium",
+      "text1": "6-9 October 2026, Bosnia and Herzegovina",
+      "coming": "Coming in"
+    },
+    "footer": {
+      "text1": "Strategic Partners",
+      "text2": "Media Partners"
+    }
+  },
+  "home": {
+    "carousel": [
+      "Excursion",
+      "Tourist Information",
+      "Fair of Agricultural Products"
+    ],
+    "headers": [
+      "International Agriculture Symposium „AGROSYM“",
+      "How to reach Jahorina from different directions?"
+    ],
+    "sidebar": [
+      "Last Announcement",
+      "Poster Session",
+      "Practical Information",
+      "Gallery",
+      "Sponsorship"
+    ],
+    "body": "AGROSYM is, since seventeen years, an annual platform for international scientific discussion on agriculture, food, rural development, environment and forestry. AGROSYM represents a good opportunity to exchange ideas, to strengthen existing and to create new academic networks, and to foster dialogue between the academia, public institutions, the private sector and civil society organizations on the recent global and regional trends in the agro-food sector. AGROSYM covers the following thematic areas: plant production, plant protection and food safety, organic agriculture, environment protection and natural resources management, animal husbandry, rural development and agro-economy, and forestry and agroforestry. Multidisciplinary results reported during AGROSYM will contribute to the dissemination of knowledge and good practices to all actors of the agro-food chain (e.g. farmers, extension agents, researchers, policy makers) as well as the general public about the importance of agriculture and food science, one of the most important strategic areas of many national research strategies."
+  },
+  "symposium": {
+    "heading": "SYMPOSIUM VENUE",
+    "text": "Vucko Hotel Jahorina is a modern 4-star hotel, offering a wide range of different events and activities all year round. It is situated in the centre of the Jahorina ski centre, 25km from Sarajevo. It lies 1550 m above sea level. Aparthotel 'Vucko' continued the tradition of exclusive hotel built for the Olympic Games in Sarajevo 'Winter '84.' 'Vucko' is named after the official mascot of the XIV Winter Olympic Games, it was designed to accommodate VIP guests, and among the first guests 'Vucko' were the Swedish King Gustav, Juan Antonio Samaranch and other officials XIV ZOI.The entire interior and the furniture in the hotel are an original design and made of hardwood. The rooms at the Vucko Jahorina feature cable TV with international channels, a safe, a minibar and hydromassage showers in the bathrooms. The menu represents a select combination of national and regional dishes, bringing together Bosnian and Serbian, as well as French and Italian cuisine. The guests can enjoy different services in spa & wellness centre which include our swimming pool, sauna, Jacuzzi and different types of massage. Other services include: room service, entertainment for children, child care and babysitting services, Wi-Fi available throughout the hotel, underground car park, ski rental and service, ski school, skiing equipment shop, original handmade souvenir shop, conference halls, tennis, basketball, football, handball, volleyball court on site, pet friendly."
+  },
+  "about": {
+    "agrosym": {
+      "heading": "International Agriculture Symposium „AGROSYM“",
+      "text1": "AGROSYM is, since thirteen years, an annual platform for international scientific discussion on agriculture, food, rural development, environment and forestry. AGROSYM represents a good opportunity to exchange ideas, to strengthen existing and to create new academic networks, and to foster dialogue between the academia, public institutions, the private sector and civil society organizations on the recent global and regional trends in the agro-food sector. AGROSYM covers the following thematic areas: plant production, plant protection and food safety, organic agriculture, environment protection and natural resources management, animal husbandry, rural development and agro-economy, and forestry and agroforestry. Multidisciplinary results reported during AGROSYM will contribute to the dissemination of knowledge and good practices to all actors of the agro-food chain (e.g. farmers, extension agents, researchers, policy makers) as well as the general public about the importance of agriculture and food science, one of the most important strategic areas of many national research strategies.",
+      "important": "IMPORTANT: ",
+      "text2": "The 10<sup>th</sup>edition of the International Agriculture Symposium “AGROSYM 2019” made an important contribution to the agriculture practice in different areas. During the four-day Symposium (3-6 October 2019), over 1000 contributions were presented to more than 1000 participants representing 85 world countries (list of participants` countries available <a href='/documents/List%20of%20countries%20-%20AGROSYM%202019.pdf'>here</a>).",
+      "text3": "The official Symposium language is English.<br><span style='text-decoration: underline;'>All submitted abstracts and full papers for AGROSYM Symposium are peer-reviewed.</span>"
+    },
+    "topics": [
+      {
+        "heading": "Plant production",
+        "topic": "horticulture; viticulture and enology; fruit growing; field crops; cereals; ornamental, aromatic and medicinal plants; grassland and pasture management; agronomy; botany and phytosociology; plant physiology; genetics, breeding and biotechnology; seed and propagating material production; nutrient management and fertilization; tillage; mechanisation."
+      },
+      {
+        "heading": "Plant protection and food safety",
+        "topic": "integrated pest (bacteria, fungi, viruses, virus-like agents, nematodes, insects, mites) management; biological control; plant biotic and abiotic disorders; plant tolerance and resistance; weed control; quarantine pests; pesticide residues; pesticide resistance; food contaminants; plant certification; food technology; food safety; post-harvest handling and technologies."
+      },
+      {
+        "heading": "Organic Agriculture and Agroecology ",
+        "topic": "production techniques; agroecology and agroecosystem management; soil fertility management (cover crops, mulch, compost); regulatory framework (standards, legislation, inspection, certification, accreditation and labelling); socio-economics of the organic agro-food sector."
+      },
+      {
+        "heading": "Environment protection and natural resources management",
+        "topic": "soil and water conservation; soil, water and land resources management; sustainable watershed management; biodiversity and agro-ecosystems management; landscaping and landscape management; irrigation and drainage; pedology; agro-meteorology; soil erosion; sediment transport; land use and climate change; land degradation and desertification; salinity; soil-water-plant-atmosphere continuum; environmental impacts and footprints of food production and consumption; food losses and waste; wastewater treatment systems; multifunctionality; biofuels/biodiesels and renewable energy; robotics and automation solutions; precision agriculture; climate-smart farming; conservation agriculture; digital agriculture; sustainable use and modelling of natural resources; life cycle assessment; ecosystem services; policies related to environment protection and natural resources management."
+      },
+      {
+        "heading": "Animal husbandry",
+        "topic": "animal production including poultry and aviculture; pastoralism; marine biology; animal health and zoonoses; safety of animal products; physiology; animal nutrition; animal welfare; epidemiology; biosecurity; veterinary services; genetics and breeding; grazing management; wildlife management; fisheries and aquaculture; beekeeping."
+      },
+      {
+        "heading": "Rural development and agro-economy",
+        "topic": "rural policy; farm economics and management; governance; rural economy diversification; rural finance; green economy; bio-economy; circular economy; blue economy; rural tourism; social capital, social inclusion and rural institutions; rural services; rural sociology; rural-urban interactions; urban and peri-urban agriculture; local, territorial and area-based development; rural innovation systems; innovation in agricultural training; digitalization and digital agriculture; artificial intelligence in agriculture; ICT in agriculture; food security and food sovereignty; rural networks and clusters; food chain organization; valorisation of typical and traditional products; gender issues; agricultural extension and advisory services; rural resilience, poverty and vulnerability; insurance and risk management in agriculture; green finance; ethical issues; food value chains; food supply chains; food 4.0; sustainability and resilience in agri-food systems."
+      },
+      {
+        "heading": "Forestry and agro-forestry",
+        "topic": "forest and climate change; forestry 4.0; genetics, breeding and physiology of forest species; silviculture; seed management; nursery production; deforestation; afforestation and reforestation; forest health; forest fires; forest management; forest utilization; forest policy and economy; biomass production and utilization; environmental applications of forest trees; urban forests; landscape management; agro-forestry systems; forest tourism and recreation facilities; forest ecosystem services."
+      }
+    ],
+    "topicsAlert": "Received contributions that are related to agriculture, food, rural development and forestry but are not directly linked to the seven sessions will be either included in one of the abovementioned sessions depending on paper topic or a new session will be introduced if a significant number of manuscripts dealing with the same topic is provided.",
+    "organizers": [
+      {
+        "imgUrl": "../../../../assets/images/organizers/pof.png",
+        "url": "http://www.pof.ues.rs.ba/en/home/",
+        "heading": "Faculty of Agriculture University of East Sarajevo, Bosnia and Herzegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/agrifbg.png",
+        "url": "http://www.agrif.bg.ac.rs/",
+        "heading": "Faculty of Agriculture, University of Belgrade, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/CIHEAM-BARI_RVB.png",
+        "url": "http://www.iamb.it",
+        "heading": "CIHEAM - Bari, Italy"
+      }
+    ],
+    "collaboratorsText": "Co-organizers",
+    "collaborators": [
+      {
+        "imgUrl": "../../../../assets/images/organizers/iserd.png",
+        "url": "http://www.iserd.net/",
+        "heading": "International Society of Environment and Rural Development, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb_B.EN.A.jpg",
+        "url": "http://www.benaweb.gr/",
+        "heading": "Balkan Environmental Association (B.EN.A), Greece"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/boku.png",
+        "url": "https://www.boku.ac.at/en/",
+        "heading": "Centre for Development Research, University of Natural Resources and Life Sciences (BOKU), Austria"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/pgatu.jpg",
+        "url": "http://pgsha.ru/en/today/",
+        "heading": "Perm State Agro-Technological University, Russia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/voronezh.png",
+        "url": "http://eng.vsau.ru/",
+        "heading": "Voronezh State Agricultural University named after Peter The Great, Russia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/japanlogo.jpg",
+        "url": "https://www.nodai.ac.jp/english/",
+        "heading": "Tokyo University of Agriculture, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/jiangsu.png",
+        "url": "http://www.jstu.edu.cn",
+        "heading": "Jiangsu University, People's Republic of China"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/shinsu.png",
+        "url": "https://www.shinshu-u.ac.jp/english/",
+        "heading": "Shinshu University, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/greecelogo.jfif",
+        "url": "https://www.uowm.gr/en/",
+        "heading": "Faculty of Agriculture, University of Western Macedonia, Greece"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/arid.png",
+        "url": "https://www.uaar.edu.pk/index.php",
+        "heading": "Arid Agricultural University, Rawalpindi, Pakistan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/meknes.jpg",
+        "url": "https://www.enameknes.ac.ma/",
+        "heading": "National School of Agriculture, Meknes, Morocco"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/eunors%20logo.jpg",
+        "url": "http://eunors.org/?lang=en",
+        "heading": "Enterprise Europe Network (EEN)"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/akdeniz.png",
+        "url": "http://ziraat.akdeniz.edu.tr/",
+        "heading": "Faculty of Agriculture, University of Akdeniz - Antalya, Turkey"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/selcuk.png",
+        "url": "http://www.selcuk.edu.tr/",
+        "heading": "Selçuk University, Turkey"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/unict.png",
+        "url": "https://www.di3a.unict.it/en",
+        "heading": "Department of Agriculture, Food, and Environment, University of Catania, Italy"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/usamv.png",
+        "url": "http://www.usamv.ro/en/",
+        "heading": "University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Slovaknitra.jpg",
+        "url": "http://www.uniag.sk/en/",
+        "heading": "Slovak University of Agriculture in Nitra, Slovakia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/uipve.png",
+        "url": "https://sops.gov.ua/en/",
+        "heading": "Ukrainian Institute for Plant Variety Examination, Kyiv, Ukraine"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/nubip.png",
+        "url": "https://nubip.edu.ua/en",
+        "heading": "National University of Life and Environmental Sciences of Ukraine, Kyiv, Ukraine"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Valahia_Targoviste.jpg",
+        "url": "https://www.valahia.ro/en/",
+        "heading": "Valahia University of Targoviste, Romania"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logonaas.png",
+        "url": "http://en.naas.gov.ua/ustanovy/national-scientific-centre-institute-of-agriculture-of-the-national-academy-of-agrarian-sciences-of-/",
+        "heading": "National Scientific Center „Institute of Agriculture of NAAS“, Kyiv, Ukraine"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo_green.png",
+        "url": "http://en.spbftu.ru/",
+        "heading": "Saint Petersburg State Forest Technical University, Russia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/northwest.jpg",
+        "url": "https://english.nwu.edu.cn/",
+        "heading": "Northwest Normal University, People's Republic of China"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo%20UV.jpg",
+        "url": "http://www.uv.es/uvweb/college/en/university-valencia-1285845048380.html",
+        "heading": "University of Valencia, Spain"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/egipat.png",
+        "url": "http://www.agr.cu.edu.eg/langs/",
+        "heading": "Faculty of Agriculture, Cairo University, Egypt"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/TMU%20English%20Logo.jpg",
+        "url": "http://www.modares.ac.ir/en/",
+        "heading": "Tarbiat Modares University, Iran"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/mehico.png",
+        "url": "https://chapingo.mx/web/",
+        "heading": "Chapingo Autonomous University, Mexico"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/cangzhou.jpg",
+        "url": "http://caztc.admissions.cn/",
+        "heading": "Cangzhou Normal University, People's Republic of China"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Perugia.png",
+        "url": "http://dsa3.unipg.it/",
+        "heading": "Department of Agricultural, Food and Environmental Sciences, University of Perugia, Italy"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/isatunis.png",
+        "url": "http://www.isa-cm.agrinet.tn/index.php?lang=en",
+        "heading": "Higher Institute of Agronomy, Chott Mariem-Sousse, Tunisia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/yekta.jpg",
+        "url": "http://wmsi.ir/index.php?slc_lang=en&amp;sid=1",
+        "heading": "Watershed Management Society of Iran"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/IAS.png",
+        "url": "https://www.ias.bg/english/index_en.html",
+        "heading": "Institute of Animal Science - Kostinbrod, Bulgaria"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/joseph_ki_zerbo.png",
+        "url": "https://www.ujkz.bf/",
+        "heading": "University Joseph Ki-Zerbo, Burkina Faso"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/uam_logo_seul.png",
+        "url": "https://www.uam.edu.ne/",
+        "heading": "University Abdou Moumouni, Niger"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/SEASN.png",
+        "url": "https://www.seasn.com.hr/en/home",
+        "heading": "SEASN- South Eastern Advisory Service Network, Croatia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ekonomski-fakultet-brcko-logo.png",
+        "url": "http://www.efb.ues.rs.ba/lat/index.php",
+        "heading": "Faculty of Economics Brcko, University of East Sarajevo, Bosnia and Herzegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo.gif",
+        "url": "http://www.btf.ucg.ac.me",
+        "heading": "Biotechnical Faculty, University of Montenegro, Montenegro"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/agronomski_zagreb.png",
+        "url": "https://www.agr.unizg.hr/",
+        "heading": "Faculty of Agriculture, University of Zagreb, Croatia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ifvc_rgb.png",
+        "url": "http://www.nsseme.com/en/",
+        "heading": "Institute of Field and Vegetable Crops, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logosum.png",
+        "url": "http://www.ilfe.org/",
+        "heading": "Institute of Lowland Forestry and Environment, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ipnlogo.jpg",
+        "url": "http://psss.rs/page.php?63",
+        "heading": "Institute for Science Application in Agriculture, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo_institut_2013.gif",
+        "url": "http://www.poljinstrs.org/en/",
+        "heading": "Agricultural Institute of Republic of Srpska - Banja Luka, Bosnia and Herzegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/instzemun.jpg",
+        "url": "http://www.mrizp.rs",
+        "heading": "Maize Research Institute “Zemun Polje”, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/fakultet-poljo.jpg",
+        "url": "http://polj.uns.ac.rs/en",
+        "heading": "Faculty of Agriculture, University of Novi Sad, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logoukim.png",
+        "url": "http://istoc.ukim.edu.mk/?lang=en",
+        "heading": "Institute for Animal Science, Ss. Cyril and Methodius University in Skopje, Macedonia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb-AINS.png",
+        "url": "http://www.ains.rs/",
+        "heading": "Academy of Engineering Sciences of Serbia, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/NDAB-Grb.jpg",
+        "url": "http://bsaae.bg.ac.rs/index.php?option=com_content&amp;view=article&amp;id=28:ndaeb-bsaae&amp;catid=2:uncategorised&amp;Itemid=131&amp;lang=en",
+        "heading": "Balkan Scientific Association of Agricultural Economics, Serbia"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb_IEP.png",
+        "url": "http://www.iep.bg.ac.rs",
+        "heading": "Institute of Agricultural Economics, Serbia"
+      }
+    ],
+    "committees": [
+      {
+        "heading": "Honorary Committee",
+        "people": [
+          {
+            "header": "President",
+            "title": "Prof. dr. Dusan Kovacevic",
+            "text": "Honorary president of AGROSYM Agriculture Symposium, Serbia"
+          },
+          {
+            "title": "Mr. Andjelka Kuzmic",
+            "text": "Minister of Agriculture, Water Management and Forestry of Republic of Srpska, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr. Draga Mastilovic",
+            "text": "Minister of Scientific-Technological Development, Higher Education and Information Society of Republic of Srpska, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Mario T. Tabucanon",
+            "text": "President of the International Society of Environment and Rural Development, Japan"
+          },
+          {
+            "title": "Prof. dr Milan Kulic",
+            "text": "Rector of the University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Vladan Bogdanovic",
+            "text": "Dean of the Faculty of Agriculture, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Dr. Biagio De Terlizzi",
+            "text": "Director of the Mediterranean Agronomic Institute of Bari, Italy"
+          },
+          {
+            "title": "Prof. Dr. Hüseyin YILMAZ",
+            "text": "Rector of the Selcuk University, Turkey"
+          },
+          {
+            "title": "Prof. dr Aleksey Andreev",
+            "text": "Rector of the Perm State Agro-Technological University, Russia"
+          },
+          {
+            "title": "Prof. dr Alexander Agibalov",
+            "text": "Rector of the Voronezh State Agricultural University named after Peter The Great, Russia"
+          },
+          {
+            "title": "Prof. dr Xing Weihong",
+            "text": "President of Jiangsu University, People’s Republic of China"
+          },
+          {
+            "title": "Prof. dr Barbara Hinterstoisser",
+            "text": "Vice-Rector of the University of Natural Resources and Life Sciences (BOKU), Austria"
+          },
+          {
+            "title": "Prof. dr Sorin Mihai Cimpeanu",
+            "text": "Rector of the University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+          },
+          {
+            "title": "Prof. Shinichi Yonekura",
+            "text": "Vice-President of the Shinshu University, Japan"
+          },
+          {
+            "title": "Doc. Ing. Klaudia Halászová",
+            "text": "Rector of the Slovak University of Agriculture in Nitra, Slovakia"
+          },
+          {
+            "title": "Prof. dr Calin D. Oros",
+            "text": "Rector of the Valahia University of Targoviste, Romania"
+          },
+          {
+            "title": "Prof. Dr Katerina Melfou",
+            "text": " Dean of the Faculty of Agriculture, University of Western Macedonia, Greece"
+          },
+          {
+            "title": "Prof. dr Amr Ahmed Mostafa",
+            "text": "Dean of the Faculty of Agriculture, Cairo University, Egypt"
+          },
+          {
+            "title": "Prof. dr José Sergio Barrales Domínguez",
+            "text": "Rector of the Chapingo Autonomous University, Mexico"
+          },
+          {
+            "title": "Prof. dr Davut Karayel",
+            "text": "Dean of Faculty of Agriculture, University of Akdeniz - Antalya, Turkey"
+          },
+          {
+            "title": "Prof. Dr EGUCHI Fumio",
+            "text": "Rector of the Tokyo University of Agriculture, Japan"
+          },
+          {
+            "title": "Prof. dr Muhammad Naeem",
+            "text": "Vice-Chancellor of Arid Agricultural University, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Zhang Zhanping",
+            "text": "President of Cangzhou Normal University, People's Republic of China"
+          },
+          {
+            "title": "Prof. dr Wang Zhanren",
+            "text": "President of Nortwest Normal University, People's Republic of China"
+          },
+          {
+            "title": "Dr Chokri Thabet",
+            "text": "the General Director of the High Agronomic Institute of Chott Mariem, Sousse, Tunisia"
+          },
+          {
+            "title": "Prof. dr Maya Ignatova",
+            "text": "Director of the Institute of Animal Science- Kostinbrod, Bulgaria"
+          },
+          {
+            "title": "Prof. dr Seyed Hamidreza Sadeghi",
+            "text": "Professor at Tarbiat Modares University and the President of the Watershed Management Society of Iran, Iran"
+          },
+          {
+            "title": "Prof. Jean-Francois Silas Kobiane",
+            "text": "President of the University Joseph Ki-Zerbo, Burkina Faso"
+          },
+          {
+            "title": "Prof. dr Francesco Tei",
+            "text": "Director of the Department of Agricultural, Food and Environmental Sciences, University of Perugia, Italy"
+          },
+          {
+            "title": "Prof. dr Viktor Kaminskyi",
+            "text": "Director of National Scientific Center „Institute of Agriculture of NAAS“, Kyiv, Ukraine"
+          },
+          {
+            "title": "Dr. Igor Hrovatič",
+            "text": "President of  South Eastern Advisory Service Network, Croatia"
+          },
+          {
+            "title": "Prof. dr Mirza Dautbasic",
+            "text": "Dean of the Faculty of Forestry, University of Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Bozidarka Markovic",
+            "text": "Dean of the Biotechnical Faculty, University of Podgorica, Montenegro"
+          },
+          {
+            "title": "Prof. dr Rade Jovanovic",
+            "text": "Director of the Institute for Science Application in Agriculture, Serbia"
+          },
+          {
+            "title": "Prof. dr Srdjan Lalic",
+            "text": "Dean of the Faculty of Economics Brcko, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Vojislav Trkulja",
+            "text": "Director of Agricultural Institute of Republic of Srpska - Banja Luka, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Miodrag Tolimir",
+            "text": "Director of the Maize Research Institute “Zemun Polje”, Serbia"
+          },
+          {
+            "title": "Prof. Dr. Dragana Latkovic",
+            "text": "Director of the Institute of Field and Vegetable Crops, Serbia"
+          },
+          {
+            "title": "Prof. dr Nenad Magazin",
+            "text": "Dean of the Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Prof. dr Rodne Nastova",
+            "text": "Director of the Institute for Animal Science, Skoplje, Macedonia"
+          },
+          {
+            "title": "Prof. dr Sasa Orlovic",
+            "text": "Director of the Institute of Lowland Forestry and Environment, Serbia"
+          },
+          {
+            "title": "Prof. dr Jonel Subic",
+            "text": "Director of the Institute of Agricultural Economics, Serbia"
+          },
+          {
+            "title": "Prof. dr Branko Kovacevic",
+            "text": "President of the Academy of Engineering Sciences of Serbia, Serbia"
+          },
+          {
+            "title": "Prof. dr Radovan Pejanovic",
+            "text": "President of Balkan Scientific Association of Agricultural Economics, Serbia"
+          }
+        ]
+      },
+      {
+        "heading": "Scientific Committee",
+        "people": [
+          {
+            "header": "President",
+            "title": "Dr. Hamid El Bilali",
+            "text": "Mediterranean Agronomic Institute of Bari, Italy"
+          },
+          {
+            "header": "Vice-president",
+            "title": "Prof. dr Sinisa Berjan",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "header": "Vice-president",
+            "title": "Prof. dr Zeljko Dolijanovic",
+            "text": "Faculty of Agriculture, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Prof. dr Machito Mihara",
+            "text": "Tokyo University of Agriculture, Japan"
+          },
+          {
+            "title": "Prof. dr John Brayden",
+            "text": "Norwegian Agricultural Economics Research Institute (NILF), Norway"
+          },
+          {
+            "title": "Prof. dr Steve Quarie",
+            "text": "Visiting Professor, School of Biology, Newcastle University, United Kingdom"
+          },
+          {
+            "title": "Prof. dr Andreas Melcher",
+            "text": "CDR, University of Natural Resources and Life Sciences (BOKU), Vienna, Austria"
+          },
+          {
+            "title": "Prof. dr Dieter Trautz",
+            "text": "University of Applied Science, Germany"
+          },
+          {
+            "title": "Prof. dr Mustafa Harmankaya",
+            "text": "Dean of Faculty of Agriculture, University of Selçuk- Konya, Turkey"
+          },
+          {
+            "title": "Prof. dr Sergei Eliseev",
+            "text": "Perm State Agro-Technological University, Russia"
+          },
+          {
+            "title": "Prof. dr Dani Shtienberg",
+            "text": "full professor, Department of Plant pathology and Weed Research, ARO, the Volcani Center, Bet Dagan, Israel"
+          },
+          {
+            "title": "Prof. dr William Meyers",
+            "text": "Howard Cowden Professor of Agricultural and Applied Economics, University of Missouri, USA"
+          },
+          {
+            "title": "Prof. dr Markus Schermer",
+            "text": "Department of Sociology, University of Innsbruk, Austria"
+          },
+          {
+            "title": "Prof. dr Carmelo Rapisalda",
+            "text": "Department of Agriculture, Food and Environment; University of Catania, Italy"
+          },
+          {
+            "title": "Prof. dr Thomas G. Johnson",
+            "text": "University of Missouri – Columbia, USA"
+          },
+          {
+            "title": "Prof. dr Fokion Papathanasiou",
+            "text": "School of Agricultural Sciences, University of Western Macedonia, Greece"
+          },
+          {
+            "title": "Prof. dr Sabahudin Bajramovic",
+            "text": "Faculty of Agriculture and Food Sciences, University of Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Hiromu Okazawa",
+            "text": "Faculty of Regional Environment Science, Tokyo University of Agriculture, Japan"
+          },
+          {
+            "title": "Prof. dr Tatiana Sivkova",
+            "text": "Faculty for Veterinarian Medicine and Zootechny, Perm State Agro-Technological University, Russia"
+          },
+          {
+            "title": "Prof. dr Aleksej Lukin",
+            "text": "Voronezh State Agricultural University named after Peter The Great, Russia"
+          },
+          {
+            "title": "Prof. dr Matteo Vittuari",
+            "text": "Faculty of Agriculture, University of Bologna, Italy"
+          },
+          {
+            "title": "Prof. Katsuharu Saito",
+            "text": "Faculty of Agriculture, Shinshu University, Japan"
+          },
+          {
+            "title": "Prof. dr. Ebrahim Sepehr",
+            "text": "Faculty of Agriculture, Urmia University, Iran"
+          },
+          {
+            "title": "Prof. dr. Andrea Criscione",
+            "text": "Department of Agriculture, Food and Environment, University of Catania, Italy"
+          },
+          {
+            "title": "Prof. Giorgio Testa",
+            "text": "Department of Agriculture, Food and Environment, University of Catania, Italy"
+          },
+          {
+            "title": "Prof. Gabriella Vindigni",
+            "text": "Department of Agriculture, Food and Environment, University of Catania, Italy"
+          },
+          {
+            "title": "Prof. dr Seyed Mohsen Hosseini",
+            "text": "Faculty of Natural Resources, Tarbiat Modares University, Iran"
+          },
+          {
+            "title": "Prof. dr Ardian Maci",
+            "text": "Faculty of Agriculture and Environment, Agricultural University of Tirana, Albania"
+          },
+          {
+            "title": "Prof. dr Regucivilla A. Pobar",
+            "text": "Bohol Island State University, Philippines"
+          },
+          {
+            "title": "Dr. Bilal Saeed Khan",
+            "text": "Faculty of Agriculture, University of Agriculture, Faisalabad, Punjab, Pakistan"
+          },
+          {
+            "title": "Prof. dr Azeem Khalid",
+            "text": "Arid Agriculture University, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Aayesha Riaz",
+            "text": "Arid Agriculture University, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Munir Ahmad",
+            "text": "Arid Agriculture University, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Sudheer Kundukulangara Pulissery",
+            "text": "Kerala Agricultural University, India"
+          },
+          {
+            "title": "Prof. dr EPN Udayakumara",
+            "text": "Faculty of Applied Sciences, Sabaragamuwa University, Sri Lanka"
+          },
+          {
+            "title": "Prof. dr Vladimir Smutný",
+            "text": "full professor, Mendel University, Faculty of agronomy, Czech Republic"
+          },
+          {
+            "title": "Prof. dr Franc Bavec",
+            "text": "full professor, Faculty of Agriculture and Life Sciences, Maribor, Slovenia"
+          },
+          {
+            "title": "Prof. dr Natalija Bogdanov",
+            "text": "Faculty of Agriculture, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Prof. dr Richard Barichello",
+            "text": "Faculty of Land and Food Systems, University of British Columbia, Canada"
+          },
+          {
+            "title": "Prof. dr Francesco Porcelli",
+            "text": "University of Bari Aldo Moro, Italy"
+          },
+          {
+            "title": "Prof. dr Vasilije Isajev",
+            "text": "Faculty of Forestry, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Prof. dr Elazar Fallik",
+            "text": "Agricultural Research Organization (ARO), Volcani, Israel"
+          },
+          {
+            "title": "Prof. dr Junaid Alam Memon",
+            "text": "Pakistan Institute of Development Economics, Pakistan"
+          },
+          {
+            "title": "Prof. Aziz Abouabdillah",
+            "text": "National School of Agriculture, Meknes, Morocco"
+          },
+          {
+            "title": "Prof. dr. Jorge Batlle-Sales",
+            "text": "Department of Biology, University of Valencia, Spain"
+          },
+          {
+            "title": "Prof. dr Pandi Zdruli",
+            "text": "Land and Water Resources Department; IAMB, Italy"
+          },
+          {
+            "title": "Prof. dr Mladen Todorovic",
+            "text": "Land and Water Resources Department; IAMB, Italy"
+          },
+          {
+            "title": "Prof. dr Aleksejs Zacepins",
+            "text": "Latvia University of Life Sciences and Technologies, Latvia"
+          },
+          {
+            "title": "Prof. dr Maksym Melnychuk",
+            "text": "National Academy of Agricultural Science of Ukraine, Ukraine"
+          },
+          {
+            "title": "Prof. dr Borys Sorochynskyi",
+            "text": "Ukrainian Institute for Plant Variety Examination, Kyiv, Ukraine"
+          },
+          {
+            "title": "Dr. Lorenz Probst",
+            "text": "CDR, University of Natural Resources and Life Sciences (BOKU), Vienna, Austria"
+          },
+          {
+            "title": "Prof. Dragana Sunjka",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Prof.dr Miodrag Dimitrijevic",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Prof. dr Mohsen Boubaker",
+            "text": "High Institute of Agronomy of Chott Meriem, Sousse, Tunisia"
+          },
+          {
+            "title": "Prof. dr Ion Viorel",
+            "text": "University of Agronomic Sciences and Veterinary Medicine of Bucharest,  Romania"
+          },
+          {
+            "title": "Prof. dr. Chuleemas Boonthai Iwai",
+            "text": "Faculty of Agriculture, Khon Kaen University, Thailand"
+          },
+          {
+            "title": "Prof. dr Wathuge T.P.S.K. Senarath",
+            "text": "Department of Botany, University of Sri Jayewardenepura, Colombo, Sri Lanka"
+          },
+          {
+            "title": "Dr. Hamada Abdelrahman",
+            "text": "Soil Science Dept., Faculty of Agriculture, Cairo University, Egypt"
+          },
+          {
+            "title": "Prof. dr Maya Ignatova",
+            "text": "Director of the Institute of Animal Science- Kostinbrod, Bulgaria"
+          },
+          {
+            "title": "Prof. dr Ioannis Ν. Xynias",
+            "text": "School of Agricultural Technology & Food Technology and Nutrition, Western Macedonia University of Applied Sciences, Greece"
+          },
+          {
+            "title": "PhD ing. Artur Rutkiewicz",
+            "text": "Department of Forest Protection, Institute of Forest Sciences, Warsaw University of Life Sciences - SGGW, Poland"
+          },
+          {
+            "title": "Prof. dr Mohammad Sadegh Allahyari",
+            "text": "Islamic Azad University, Rasht Branch, Iran"
+          },
+          {
+            "title": "Dr. Lalita  Siriwattananon",
+            "text": "Faculty of Agricultural Technology, Rajamangala University of Technology Thanyaburi (RMUTT), Thailand"
+          },
+          {
+            "title": "Prof. dr Konstantin Korlyakov",
+            "text": "Perm Agricultural Research Institute, Russia"
+          },
+          {
+            "title": "Dr. Larysa Prysiazhniuk",
+            "text": "Ukrainian Institute for Plant Variety Examination, Kyiv, Ukraine"
+          },
+          {
+            "title": "Prof. dr Oksana Kliachenko",
+            "text": "National University of Life and Environmental Science of Ukraine, Ukraine"
+          },
+          {
+            "title": "Dr. Abid Hussain",
+            "text": "International Centre for Integrated Mountain Development (ICIMOD), Nepal"
+          },
+          {
+            "title": "Dr. Amrita Ghatak",
+            "text": "Gujarat Institute of Development Research (GIDR), India"
+          },
+          {
+            "title": "Prof. dr Naser Sabaghnia",
+            "text": "University of Maragheh, Iran"
+          },
+          {
+            "title": "Dr. Karol Wajszczuk",
+            "text": "Poznan University of Life Sciences, Poland"
+          },
+          {
+            "title": "Prof. dr Penka Moneva",
+            "text": "Institute of Animal Science - Kostinbrod, Bulgaria"
+          },
+          {
+            "title": "Prof. dr Mostafa K. Nassar",
+            "text": "Animal husbandry Dept., Faculty of Agriculture, Cairo University, Egypt"
+          },
+          {
+            "title": "Prof. dr Andrzej Kowalski",
+            "text": "Director of the Institute for Agricultural and Food Economy, Warzawa-Poland"
+          },
+          {
+            "title": "Prof. dr Yalcin Kaya",
+            "text": "The Director of the Plant Breeding Research Center, University of Trakya, Turkey"
+          },
+          {
+            "title": "Prof. dr Sanja Radonjic",
+            "text": "Biotechnical Faculty, University of Montenegro, Montenegro"
+          },
+          {
+            "title": "Prof. dr Ionela Dobrin",
+            "text": "Department for Plant Protection, University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+          },
+          {
+            "title": "Prof. dr Inocencio Buot Jr.",
+            "text": "Institute of Biological Sciences, College of Arts and Sciences, University of the Philippines Los Banos, Philippines"
+          },
+          {
+            "title": "Prof. dr Monica Paula Marin",
+            "text": "Department for Animal Husbandry, University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+          },
+          {
+            "title": "Prof. dr Nedeljka Nikolova",
+            "text": "Institute for Animal Science, Ss. Cyril and Methodius University in Skopje, Republic of Macedonia"
+          },
+          {
+            "title": "Prof. dr Mohammad Al-Mamun",
+            "text": "Department of Animal Nutrition, Bangladesh Agricultural University, Bangladesh"
+          },
+          {
+            "title": "Prof. dr Anucha Wittayakorn-Puripunpinyoo",
+            "text": "School of Agriculture and Co-operatives, Sukhothai Thammathirat Open University, Nonthaburi, Thailand"
+          },
+          {
+            "title": "Dr. Redouane Choukr-Allah",
+            "text": "International Center for Biosaline Agriculture (ICBA), United Arab Emirates"
+          },
+          {
+            "title": "Prof. dr Ignacio J. Díaz-Maroto",
+            "text": "High School Polytechnic, University of Santiago de Compostela, Spain"
+          },
+          {
+            "title": "Prof. dr Nidal Shaban",
+            "text": "University of Forestry Sofia, Bulgaria"
+          },
+          {
+            "title": "Prof. dr Mehdi Shafaghati",
+            "text": "Faculty of Geography, Tarbiat Moalem (kharazmi) University, Iran"
+          },
+          {
+            "title": "Prof. dr Youssif Sassine",
+            "text": "Lebanese University Beirut, Lebanon"
+          },
+          {
+            "title": "Prof. dr Cafer Topaloglu",
+            "text": "Faculty of Tourism, Mugla Sitki Kocman University, Turkey"
+          },
+          {
+            "title": "Prof. dr Seyed Hamidreza Sadeghi",
+            "text": "Faculty of Natural Resources, Tarbiat Modares University, Iran"
+          },
+          {
+            "title": "Prof. Zain Ul Abdin",
+            "text": "Department of Entomology, University of Agriculture, Faisalabad, Pakistan"
+          },
+          {
+            "title": "Prof. dr Mohsen Mohseni Saravi",
+            "text": "University of Teheran and Member of WMSI Management Board, Iran"
+          },
+          {
+            "title": "Prof. dr Branislav Draskovic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Mahmood Arabkhedri",
+            "text": "Soil Conservation and Watershed Management Research Institute and Member of WMSI Management Board, Iran"
+          },
+          {
+            "title": "Prof. dr Ataollah Kavian",
+            "text": "Sari Agricultural Science and Natural Resources University and  Member of WMSI Management Board, Iran"
+          },
+          {
+            "title": "Prof. dr Tugay Ayasan",
+            "text": "Department of Organic Farming Business Management, Osmaniye, Applied Science School of Kadirli, Osmaniye Korkut Ata University, Turkey"
+          },
+          {
+            "title": "Prof. dr Sakine Özpınar",
+            "text": "Department of Farm Machinery and Technologies Engineering, Faculty of Agriculture, Çanakkale Onsekiz Mart University, Çanakkale, Turkey"
+          },
+          {
+            "title": "Prof. dr Sherein Saeide Abdelgayed",
+            "text": "Faculty of Veterinary Medicine, Cairo University, Cairo, Egypt"
+          },
+          {
+            "title": "Prof. dr Zohreh Mashak",
+            "text": "Islamic Azad University, Karaj Branch, Iran"
+          },
+          {
+            "title": "Dr. Khalid Azim",
+            "text": "National Institute of Agriculture Research, Morocco"
+          },
+          {
+            "title": "Dr. Mario Licata",
+            "text": "Department of Agricultural, Food and Forest Sciences, University of Palermo, Italy"
+          },
+          {
+            "title": "Prof. Fatiha Addyoubah",
+            "text": "Moulay Ismail University, Morocco"
+          },
+          {
+            "title": "Prof. dr Muhammad Ovais Omer",
+            "text": "Faculty of Bio-Sciences, University of Veterinary & Animal Sciences, Lahore, Pakistan"
+          },
+          {
+            "title": "Dr. Edouard Musabanganji",
+            "text": "School of Economics/CBE, University of Rwanda, Rwanda"
+          },
+          {
+            "title": "Prof. dr Kubilay Baştaş",
+            "text": "Department of Plant Protection, Faculty of Agriculture, Selçuk University, Turkey"
+          },
+          {
+            "title": "Dr. Branka Kresovic",
+            "text": "Maize Research Institute “Zemun Polje”, Serbia"
+          },
+          {
+            "title": "Dr. Milan Stevanovic",
+            "text": "Maize Research Institute “Zemun Polje”, Serbia"
+          },
+          {
+            "title": "Prof. Violeta Babic",
+            "text": "Faculty of Forestry, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Dr. Svetlana Balesevic-Tubic",
+            "text": "Institute of Field and Vegetable Crops Novi Sad, Serbia"
+          },
+          {
+            "title": "Dr. Ana Marjanovic Jeromela",
+            "text": "Institute of Field and Vegetable Crops Novi Sad, Serbia"
+          },
+          {
+            "title": "Prof. dr Tatjana Krajisnik",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Aleksandra Govedarica-Lucic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Desimir Knezevic",
+            "text": "University of Pristina, Faculty of Agriculture, Kosovska Mitrovica - Lesak, Kosovo i Metohija, Serbia"
+          },
+          {
+            "title": "Dr. Snezana Mladenovic-Drinic",
+            "text": "Maize Research Institute “Zemun Polje”, Serbia"
+          },
+          {
+            "title": "Prof. dr Nebojsa Momirovic",
+            "text": "Faculty of Agriculture, University of Belgrade, Serbia"
+          },
+          {
+            "title": "Prof. dr Osman Mujezinovic",
+            "text": "Faculty of Forestry, University of Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Dalibor Ballian",
+            "text": "Faculty of Forestry, University of Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Zoran Jovovic",
+            "text": "Biotechnical Faculty, University of Montenegro, Montenegro"
+          },
+          {
+            "title": "Prof. dr Danijel Jug",
+            "text": "Faculty of Agriculture, University of Osijek, Croatia"
+          },
+          {
+            "title": "Prof. dr Milan Markovic",
+            "text": "Biotechnical Faculty, University of Montenegro, Montenegro"
+          },
+          {
+            "title": "Prof. Mirjana Jovovic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Dejana Stanic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. Goran Marinkovic",
+            "text": "Faculty of Technical Sciences, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Dr Dejan Stojanovic",
+            "text": "Institute of Lowland Forestry and Environment, Serbia"
+          },
+          {
+            "title": "Dr Dobrivoj Postic",
+            "text": "Institute for plant protection and environment, Belgrade, Serbia"
+          },
+          {
+            "title": "Dr Srdjan Stojnic",
+            "text": "Institute of Lowland Forestry and Environment, Serbia"
+          },
+          {
+            "title": "Dunja Demirović Bajrami",
+            "text": "Research Associate, Geographical Institute “Jovan Cvijić,” Serbian Academy of Sciences and Arts, Belgrade, Serbia"
+          }
+        ]
+      },
+      {
+        "heading": "Organizing Committee",
+        "people": [
+          {
+            "header": "President",
+            "title": "Prof. dr Vesna Milic",
+            "text": "Dean of the Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. Dr Marko Gutalj",
+            "text": "Vice rector of the University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. Dr Jelena Krunic",
+            "text": "Vice rector of the University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Maroun El Moujabber",
+            "text": "Mediterranean Agronomic Institute of Bari, Italy"
+          },
+          {
+            "title": "Dr Milic Curovic",
+            "text": "The journal “Agriculture and Forestry”, Biotechnical Faculty Podgorica, University of Montenegro, Montenegro"
+          },
+          {
+            "title": "Dr. Tatiana Lysak",
+            "text": "International Relations Office, Voronezh State Agricultural University named after Peter The Great, Russia"
+          },
+          {
+            "title": "Dr. Oksana Fotina",
+            "text": "International Relations Center, Perm State Agro-Technological University, Russia"
+          },
+          {
+            "title": "Prof. dr Fokion Papathanasiou",
+            "text": "School of Agricultural Sciences, University of Western Macedonia, Greece"
+          },
+          {
+            "title": "Dr Ana Marjanović Jeromela",
+            "text": "Institute of Field and Vegetable Crops, Serbia"
+          },
+          {
+            "title": "Prof. dr Engr. Teodora Popova",
+            "text": "Institute of Animal Science - Kostinbrod, Bulgaria"
+          },
+          {
+            "title": "Dr Daniela Spina",
+            "text": "Department of Agriculture, Food and Environment, University of Catania, Italy"
+          },
+          {
+            "title": "Prof. dr Mehmet Musa Ozcan",
+            "text": "Faculty of Agriculture,  Selçuk University, Turkey"
+          },
+          {
+            "title": "Prof. dr Arfan Yousaf",
+            "text": "Arid Agricultural University, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Dr. Abdulvahed Khaledi Darvishan",
+            "text": "Faculty of Natural Resources, Tarbiat Modares University, Iran"
+          },
+          {
+            "title": "Prof. dr Nikola Pacinovski",
+            "text": "Institute for Animal Science, Ss. Cyril and Methodius University in Skopje, N. Macedonia"
+          },
+          {
+            "title": "MSc. Erasmo Velázquez Cigarroa",
+            "text": "Department of Rural Sociology, Chapingo Autonomous University, Mexico"
+          },
+          {
+            "title": "Dr. Ecaterina Stefan",
+            "text": "University of Agronomic Sciences and Veterinary Medicine of Bucharest, Romania"
+          },
+          {
+            "title": "Dr. Jeeranuch Sakkhamduang",
+            "text": "The International Society of Environmental and Rural Development, Japan"
+          },
+          {
+            "title": "Prof. Irfan Ozturk",
+            "text": "Trakya Agriculture Research Institute in Edirne, Turkey"
+          },
+          {
+            "title": "Dr. Raoudha Khanfir Ben Jenana",
+            "text": "High Institute of Agronomy of Chott Meriem, Sousse, Tunisia"
+          },
+          {
+            "title": "Dr. Romaric Kiswendsida Nanema",
+            "text": "University Joseph Ki-Zerbo, Burkina Faso"
+          },
+          {
+            "title": "Dr. Hamada Abdelrahman",
+            "text": "Soil Science Dept., Faculty of Agriculture, Cairo University, Egypt"
+          },
+          {
+            "title": "Prof. Dragana Sunjka",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "MSc. Aleksandra Susnjar",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "MSc. Dragana Boskovic",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Dr. Antonije Zunic",
+            "text": "Faculty of Agriculture, University of Novi Sad, Serbia"
+          },
+          {
+            "title": "Dr. Vedran Tomic",
+            "text": "Institute for Science Application in Agriculture, Serbia"
+          },
+          {
+            "title": "MSc. Vojin Cvijanovic",
+            "text": "Institute for Science Application in Agriculture, Serbia"
+          },
+          {
+            "title": "MSc. Mladen Petrovic",
+            "text": "Institute of Agricultural Economics, Serbia"
+          },
+          {
+            "title": "Dr. Milan Stevanovic",
+            "text": "Maize Research Institute “Zemun Polje”, Serbia"
+          },
+          {
+            "title": "Dr. Andrej Pilipovic",
+            "text": "Institute of Lowland Forestry and Environment, Serbia"
+          },
+          {
+            "title": "Dr. Sc. Morteza Behzadfar",
+            "text": "Tarbiat Modares University, Tehran, Iran"
+          },
+          {
+            "title": "Dr. Larysa Prysiazhniuk",
+            "text": "Ukrainian Institute for Plant Variety Examination, Kyiv, Ukraine"
+          },
+          {
+            "title": "Doc. dr Sead Ivojevic",
+            "text": "Faculty of Forestry, University of Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Nenad Markovic",
+            "text": "Enterprise E. N. (EEN) Coordinator, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Domagoj Group",
+            "text": "SEASN - South Eastern Advisory Service Network, Croatia"
+          },
+          {
+            "title": "Dr. Milan Ninkovic",
+            "text": "Scientific Institute of Veterinary Medicine of Serbia"
+          },
+          {
+            "title": "Prof. dr Zeljko Lakic",
+            "text": "Agricultural Institute of Republic of Srpska - Banja Luka, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Milan Jugovic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr Dejana Stanic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Milena Stankovic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Prof. dr. Stefan Stjepanovic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "MSc. Stefan Bojic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Tanja Jakisic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Boban Miletic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Nedeljka Elez",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "MSc. Selena Kovacevic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Branka Govedarica",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina"
+          },
+          {
+            "title": "Dr. Igor Djurdjic",
+            "text": "Faculty of Agriculture, University of East Sarajevo, Bosnia and Herzegovina, <strong>General Secretary</strong>"
+          }
+        ]
+      }
+    ],
+    "speakers": {
+      "text1": "Keynote Speakers' names will be announced later on!",
+      "username": "Name and surname",
+      "institution": "Institution",
+      "papersTitle": "Paper Title",
+      "list": [
+        {
+          "imgUrl": "../../../../assets/images/speakers/speaker1.jpg",
+          "title": "Sasa Orlovic",
+          "paper": "Multimodal Digital Twin of Vegetation: Integration of Hyperspectral Analysis, LiDAR-Based 3D Sensing, and Vegetation Indices in Precision Agriculture and Forestry",
+          "institution": "Institute of Lowland Forestry and Environment, University of Novi Sad, Serbia"
+        },
+        {
+          "imgUrl": "../../../../assets/images/speakers/speaker2.jpg",
+          "title": "Dr. Hamid El Bilali",
+          "paper": "Promoting Neglected and Underutilized Crop Species for Sustainable and Resilient Agri-Food Systems",
+          "institution": "International Centre for Advanced Mediterranean Agronomic Studies – Mediterranean Agronomic Institute of Bari (CIHEAM Bari), Valenzano (Bari), Italy"
+        }
+      ]
+    },
+    "programme": [
+      {
+        "day": "OCTOBER 6, 2026 (TUESDAY)",
+        "events": [
+          {
+            "time": "08:00-19:00",
+            "action": "Registration"
+          },
+          {
+            "time": "10:00-13:00",
+            "action": "Research Skills Workshop for Young Researchers"
+          },
+          {
+            "time": "14:00-15:00",
+            "action": "Opening ceremony"
+          },
+          {
+            "time": "15:00-15:30",
+            "action": "Welcome cocktail"
+          },
+          {
+            "time": "15:30-18:00",
+            "action": "Plenary lectures (<a href='https://www.aparthotelvucko.com/' target='_blank'>Hotel Vucko****</a>)"
+          },
+          {
+            "time": "18:00-19:00",
+            "action": "Music concert - traditional folklore"
+          },
+          {
+            "time": "19:00-21:00",
+            "action": "Dinner at hotel"
+          },
+          {
+            "time": "21:00",
+            "action": "Entertainment evening (live music)"
+          }
+        ]
+      },
+      {
+        "day": "OCTOBER 7, 2026 (Wednesday)",
+        "events": [
+          {
+            "time": "09:00-19:00",
+            "action": "Registration"
+          },
+          {
+            "time": "09:00-13:00",
+            "action": "Working sessions"
+          },
+          {
+            "time": "13:00-14:00",
+            "action": "Mountain cable car ride"
+          },
+          {
+            "time": "14:00-15:00",
+            "action": "Lunch and business meetings"
+          },
+          {
+            "time": "15:30-19:00",
+            "action": "Working sessions"
+          },
+          {
+            "time": "20:00",
+            "action": "Gala dinner and live music (including tasting of typical and traditional products)"
+          }
+        ]
+      },
+      {
+        "day": "OCTOBER 8, 2026 (THURSDAY)",
+        "events": [
+          {
+            "time": "08:30-10:00",
+            "action": "Working sessions"
+          },
+          {
+            "time": "10:00-19:30",
+            "action": "EXCURSION (ANDRICTOWN AND NEARBY TOURISTS ATTRACTIONS)"
+          },
+          {
+            "time": "19:30-21:00",
+            "action": "Dinner at hotel"
+          },
+          {
+            "time": "21:00",
+            "action": "Entertainment evening (live music)"
+          }
+        ]
+      },
+      {
+        "day": "OCTOBER 9, 2026 (FRIDAY)",
+        "events": [
+          {
+            "time": "09:00-10:00",
+            "action": "Final discussion and conclusions"
+          },
+          {
+            "time": "10:30-14:30",
+            "action": "Post – conference excursion (Sarajevo Old City)"
+          }
+        ]
+      }
+    ]
+  },
+  "importantInfo": {
+    "registration": {
+      "name": "First Name",
+      "lastname": "Last Name",
+      "gender": "Gender",
+      "genderAnswers": ["Male", "Female"],
+      "email": "Email",
+      "jobPosition": "Job position",
+      "institution": "Institution",
+      "country": "Country",
+      "countryCode": "Country call code",
+      "address": "Address",
+      "phoneNumber": "Phone Number",
+      "typeOfAttendance": "Type of Attendance",
+      "typeOfAttendanceAnswers": ["In Person", "Online"],
+      "presentationType": "Type of Presentation",
+      "presentationTypeAnswers": ["Poster", "Oral", "Observer"],
+      "section": "Section",
+      "sectionAnswers": [
+        "Plant production",
+        "Plant protection and food safety",
+        "Organic agriculture and agroecology",
+        "Environment protection and natural resources management",
+        "Animal husbandry",
+        "Rural development and agro-economy",
+        "Forestry and agro-forestry"
+      ],
+      "questionOne": "Will you attend excursion during Symposium?",
+      "questionOneAnswers": ["Yes", "No"],
+      "questionTwo": "Will you attend post-conference excursion?",
+      "questionTwoAnswers": ["Yes", "No"],
+      "reminder": "Abstracts have to be submitted online only in *.doc or *.docx formats. Full papers should be submitted to the following e-mail address: <a href='javascript:void(0)'>agrosym2026@gmail.com</a> not later than 30 July, 2026.",
+      "browse": "Browse Abstract",
+      "submit": "Submit"
+    },
+    "accomodation": {
+      "text1": "For the AGROSYM 2026 Symposium participants, we provided special room rates (person/night) in Hotel Vucko, which is the main symposium venue. Listed room prices include all meals ('Buffet') - breakfast, lunch and dinner.",
+      "tax": "City tax and insurance (1.3 &euro; per person/night) are not included in room price.<br>Participants are encouraged to make their room reservation in good time (2-3 months) before the Symposium date.",
+      "phone": "Phone",
+      "hotels": [
+        {
+          "name": "Hotel Vucko - New Part",
+          "url": "https://www.aparthotelvucko.com/",
+          "stars": 4,
+          "far": "Symposium Venue",
+          "items": [
+            {
+              "room": "Single room rate",
+              "price": "82 &euro;"
+            },
+            {
+              "room": "Double or twin room/apartment rate",
+              "price": "72 &euro;"
+            },
+            {
+              "room": "Triple room/apartment",
+              "price": "67 &euro;"
+            },
+            {
+              "room": "Quadruple room/apartment",
+              "price": "67 &euro;"
+            }
+          ],
+          "email": "rezervacije@aparthotelvucko.com",
+          "phone": "+387 57 206 395",
+          "img": "Vucko_1"
+        },
+        {
+          "name": "Hotel Vucko - Older Part",
+          "url": "https://www.aparthotelvucko.com/",
+          "stars": 4,
+          "far": "Symposium venue",
+          "items": [
+            {
+              "room": "Single room rate",
+              "price": "69 &euro;"
+            },
+            {
+              "room": "Double or twin room/apartment rate",
+              "price": "61 &euro;"
+            },
+            {
+              "room": "Triple room/apartment",
+              "price": "59 &euro;"
+            },
+            {
+              "room": "Quadruple room/apartment",
+              "price": "59 &euro;"
+            }
+          ],
+          "email": "rezervacije@aparthotelvucko.com",
+          "phone": "+387 57 206 395",
+          "img": "Vucko_1"
+        }
+      ]
+    },
+    "instructions": [
+      {
+        "title": "Instructions for writing abstract",
+        "pdf": "Instructions_for_writing_abstract_AGROSYM_2026.pdf"
+      },
+      {
+        "title": "Abstract Example",
+        "pdf": "Abstract_example.pdf"
+      },
+      {
+        "title": "Instructions for writing full paper",
+        "pdf": "Instructions_for_writing_full_papers_AGROSYM_2026.pdf"
+      },
+      {
+        "title": "Full paper example",
+        "pdf": "ITALY_Hamid_El_Bilali_06_POSTER_2.pdf"
+      },
+      {
+        "title": "AGROSYM oral and poster guidelines",
+        "pdf": "Oral_and_poster_guidelines_AGROSYM_2026.pdf"
+      }
+    ],
+    "download": "Download",
+    "papers": [
+      {
+        "title": "English",
+        "pdf": "Last_Announcement_2026_ENG.pdf",
+        "icon": "eng"
+      },
+      {
+        "title": "Serbian",
+        "pdf": "Poslednje_Obavjestenje_2026_SRB.pdf",
+        "icon": "srb"
+      },
+      {
+        "title": "Russian",
+        "pdf": "Last_Announcement_2026_RUS.pdf",
+        "icon": "rus"
+      },
+      {
+        "title": "Turkish",
+        "pdf": "Last_Announcement_2026_TUR.pdf",
+        "icon": "turk"
+      },
+      {
+        "title": "Chinese",
+        "pdf": "Last_Announcement_2026_CHN.pdf",
+        "icon": "china"
+      },
+      {
+        "title": "German",
+        "pdf": "Last_Announcement_2026_DE.pdf",
+        "icon": "germ"
+      },
+      {
+        "title": "Polish",
+        "pdf": "Last_Announcement_2026_POL.pdf",
+        "icon": "pol"
+      },
+      {
+        "title": "Lithuanian",
+        "pdf": "Last_Announcement_2026_LT.pdf",
+        "icon": "lith"
+      },
+      {
+        "title": "French",
+        "pdf": "Last_Announcement_2026_FR.pdf",
+        "icon": "fr"
+      },
+      {
+        "title": "Italian",
+        "pdf": "Last_Announcement_2026_ITA.pdf",
+        "icon": "it"
+      },
+      {
+        "title": "Romanian",
+        "pdf": "Last_Announcement_2026_RO.pdf",
+        "icon": "rom"
+      },
+      {
+        "title": "Bulgarian",
+        "pdf": "Last_Announcement_2026_BUG.pdf",
+        "icon": "bu"
+      },
+      {
+        "title": "Spanish",
+        "pdf": "Last_Announcement_2026_SPA.pdf",
+        "icon": "spain"
+      }
+    ],
+    "dates": [
+      {
+        "title": "Registration and submission of abstracts / full papers",
+        "date": "30 July 2026"
+      },
+      {
+        "title": "Notification of abstracts acceptance / full papers acceptance",
+        "date": "10 August 2026"
+      },
+      {
+        "title": "Detailed Programme",
+        "date": "28 September 2026"
+      },
+      {
+        "title": "AGROSYM 2026",
+        "date": "6-9 October 2026"
+      }
+    ],
+    "registrationFee": {
+      "firstTable": {
+        "thead": [
+          "Registration fee",
+          "Before 30 June 2026",
+          "After 30 June 2026"
+        ],
+        "body": [
+          {
+            "row": ["Regular", "150 &euro;", "160 &euro;"]
+          },
+          {
+            "row": ["Student*", "100 &euro;", "110 &euro;"]
+          },
+          {
+            "row": ["Accompanying person**", "100 &euro;", "110 &euro;"]
+          },
+          {
+            "row": ["Online participant***", "80 &euro;", "90 &euro;"]
+          }
+        ],
+        "footer": {
+          "text1": "*Students must provide a photocopy of valid student cards or equivalent documents by e-mail.",
+          "text2": "**Conference material is not included for accompaning persons.",
+          "text3": "***Material pack including certificate will be delivered by e-mailing service. Online participants are required to pay the participation fee no later than 15 September 2026."
+        }
+      },
+      "text": "<strong>Each participant should pay participation fee</strong>. One author can submit more than one paper and pay just one registration fee only in case if that author is the first author of all submitted papers. Payment instructions available below.",
+      "alert": "Please note that post-conference excursion (Sarajevo Old town) is not included in the registration fee. Price per person is 30 euro.",
+      "list": {
+        "title": "The registration fee includes",
+        "items": [
+          "&#10003; Full access to all Symposium sessions",
+          "&#10003; Material pack (including certificate)",
+          "&#10003; Refreshments",
+          "&#10003; Mountain cable car ride",
+          "&#10003; Music concert (traditional folklore)",
+          "&#10003; Gala dinner party",
+          "&#10003; Access to local handicrafts and agricultural fair",
+          "&#10003; Excursion during Symposium (including lunch)",
+          "&#10003; Shuttle service Sarajevo Intern. airport - hotel on Jahorina mountain - Sarajevo Intern. Airport"
+        ]
+      },
+      "heading": "INTERNATIONAL PAYMENTS IN FOREIGN CURRENCY FROM ABROAD<br>TO BOSNIA AND HERZEGOVINA/REPUBLIC OF SRPSKA<br>UNICREDIT BANK AD BANJALUKA",
+      "secondTable": {
+        "firstRow": "For payments to BLBABA22 please instruct your bank as follows",
+        "body": [
+          {
+            "row": ["Name of Beneficiary", "UNIVERZITET U ISTOČNOM SARAJEVU"]
+          },
+          {
+            "row": [
+              "Beneficiary's address",
+              "TRG REPUBLIKE SRPSKE 1, Banja Luka"
+            ]
+          },
+          {
+            "row": [
+              "Bank of Beneficiary",
+              "Unicredit bank AD Banja Luka, Ul.Marije Bursac 7, BA-78000 Banjaluka"
+            ]
+          },
+          {
+            "row": ["SWIFT", "BLBABA22"]
+          },
+          {
+            "row": ["Beneficiary's IBAN", "IBAN BA39 5517 9048 2033 1166"]
+          }
+        ]
+      },
+      "alert2": "Please, choose “OUR” as a code in your transfer charges payment option.<br> If you choose “SHARE” or “BEN” payment options, you will be charged on-site the amount that is needed to reach the full amount of registration fee. For more information <a href='/article/showpdf/paying.pdf' target='_blank'>click here.</a>",
+      "alert3": "Please send an MT103 directly to UniCredit  bank a.d. Banjaluka (BLBABA22).<br>Please send the scanned participation fee payment confirmation to the official e-mail address: <a href='javascript:void(0)'>agrosym2026@gmail.com</a>"
+    }
+  },
+  "sidebar": {
+    "practicalInfo": [
+      {
+        "title": "About Bosnia and Herzegovina",
+        "text": "Bosnia and Herzegovina (BiH) is the heart shaped land that lies in the heart of southeast Europe. Country where eastern and western civilizations met, enriched and reinforced each other throughout its long and fascinating history.<br>Official name: Bosnia and Herzegovina<br>Population: 3.8 million<br>Capital: Sarajevo<br>Area: 51,129 sq km (19,741 sq miles)<br>Administrative organisation: two entities - Republika Srpska (RS) and Federation of BiH (FBiH), and Brcko District<br>Official languages: Serbian, Croatian, Bosnian (S/C/B)<br>Religions: Muslim, Serb Orthodox, Roman Catholic, and other<br>Ethnic groups: Bosniak, Serb, Croat, and others<br>Time Zone: European Time Zone (GMT +1)<br>Power Supply: The electric supply is 220V with 50Hz frequency<br>Water: It is safe to drink tap water in Sarajevo<br>"
+      },
+      {
+        "title": "Did you know about Sarajevo?",
+        "text": "In 1914, Sarajevo was the site where the Archduke Franc Ferdinand (the Austrian heir to the throne) was assassinated, which was the event that triggered the World War I.<br>Sarajevo was the first city in Europe and the second city in the world to have a full-time operational electric tram network running through the city (the first being San Francisco).<br>Sarajevo hosted the 14th Winter Olympic Games in 1984.<br>Sarajevo is one of the Lonely Planet’s top 10 cities to visit in 2010."
+      },
+      {
+        "title": "About Jahorina mountain",
+        "text": "Olympic beauty and snow queen, Jahorina mountain is one of the biggest ski and tourist centres of Balkan area. It's just 25km from Sarajevo. The highest peak is at 1916 m above sea level.<br>Popular destinations such as Jahorina, where the nature has been so generous is attractive and acceptable to all top athletes, recreation, hunters, fishermen, mountaineers and those whose senses are eager to enjoy the peace and natural beauty. The clean mountain air does not only relax the body, but also the soul.<br>Health tourism has its perspective on Jahorina, which has favorable climate elements that have a positive effect on human health. This is primarily related to chronic lung diseases, TBC and anemia, and clean and oxygen and ozone rich air without allergens has a soothing effect on less serious nervous illnesses and recovery from more serious illnesses."
+      },
+      {
+        "title": "SYMPOSIUM VENUE - AGROSYM 2026",
+        "text": "The Symposium will be held at <a href='https://www.aparthotelvucko.com/'>Hotel Vučko</a> on Jahorina mountain, near Sarajevo."
+      },
+      {
+        "title": "LOCAL TRANSPORT ARRANGEMENT",
+        "text": "<u>AIRPORT PICK UP</u> <br>The participants are expected to arrive on 5<sup>th</sup> October 2026, one day before the beginning of the conference. The AGROSYM team will provide airport transfer to respective hotels in Jahorina mountain, based on arrival time. The pickup staff will standby at International Arrival waiting hall, with AGROSYM 2026 sign in their hands.<br>In case participants do not inform us their arrival time, participants can take the airport taxi, near the exit. The cost to reach Jahorina mountain might be around 30 &euro; per trip.<br><u>TRANSFER FROM SARAJEVO CITY CENTER</u><br>Also, we will organize shuttle transfer from the Sarajevo city centre on 6<sup>th</sup>&nbsp;of October at 11.00 a.m. (in front of hotel ETN – Bascarsija in old part of town) for participants who will arrive in Sarajevo before conference (you have to inform us in advance about number of persons if you will use this shuttle transfer).<br>It is very easy to find parking in front of ETN hotel and hotel’s address is: Safvet Bega Basagica 12, Stari grad, Sarajevo."
+      },
+      {
+        "title": "Weather",
+        "text": "October with many sunny days is good month to avoid the crowds and enjoy the barrage of orange, red and yellow leaves that paint the forests. Temperature during day time can vary from 5 – 20 °C."
+      },
+      {
+        "title": "Visa",
+        "text": "Procedures at both the borders and the airport are standardized and not complicated. Valid passport is required. EU, American and Canadian citizens do not require a visa to enter the country. Most other nations do need a visa, and getting one is possible through the Bosnian embassies in your respective countries or at the nearest Bosnian embassy, Consular, or Diplomatic Mission in the neighbouring countries.<br>The list of countries whose nationals need a visa to enter Bosnia and Herzegovina (BiH) can be found at the web pages of the Ministry of Foreign Affairs of BiH.<br>Please note that persons with valid multiple entry Schengen visa or a visa issued by the EU member state or the proper residence permit in the Schengen Area or the European Union member states can enter and stay in Bosnia 7 days. <br>Decision on visas 18.12.2014: <a href='http://www.mvp.gov.ba/konzularne_informacije/sta_konzul_moze_uciniti_za_vas/DECISION%20ON%20VISAS%20%20-%2018.12.2014.pdf'>here</a><br>"
+      },
+      {
+        "title": "Local currency",
+        "text": "Local currency is Convertible Mark - international abbreviation is BAM, i.e. KM is used locally (1.95KM=1€). Most shops will accept payment in Euros, using a 1 to 2 ratio.<br>There are many ATM machines in all major towns and cities (ATM machine available at the Congress venue – hotel Termag).<br>US dollars, British pounds, yens, and other major currencies can be exchanged at banks and exchange offices. They will also change your leftover of KM back into any of the main currencies.<br>Although credit cards are widely accepted, you should not rely on them and it is better to have some cash as well. VISA and Master cards will be accepted in most places, but no guarantee with the American Express."
+      },
+      {
+        "title": "Insurance",
+        "text": "Participants are expected to organize their own health and travel insurance for the duration of the Symposium. We strongly encourage you to purchase general travel health insurance before departure to Bosnia and Herzegovina."
+      },
+      {
+        "title": "National Cuisine",
+        "text": "Location, history, and cultural diversity have given Bosnia and Herzegovina culinary influences from Asia Minor and the Central Europe, with final touch by continental Herzegovinian and Mediterranean tradition. “Bosnian cuisine” offers, in most cases simple and natural dishes, with plenty of meat, vegetables, fruits, and milk products.<br>When in Sarajevo area you have to try a Sarajevan specialty cevapi – small, charcoal-broiled, minced-meat rissoles, served with the warm flat bread – somun, and yoghurt at one of the restaurants serving this specialty – cevabdžinica.<br>Burgedžinica is a restaurant specialising in filled pastries made with thin, flat layers of dough called pita. With meat they are called burek, with cottage cheese sirnica, with spinach and cottage cheese zeljanica, with pumpkin tikvenjaca, and with potatoes krompiruša."
+      },
+      {
+        "title": "Water",
+        "text": "Almost every town in Republic of Srpska and Bosnia and Herzegovina has one or more public fountains with water of excellent quality for thirsty travellers. Bosnia is also rich with small springs and streams of sparkling fresh water to be found along many mountain walking roads. In short, there are no worries when drinking water in Bosnia, be it from the tap or elsewhere. It is probably of higher quality than you have it at home!"
+      },
+      {
+        "title": "Coffee and tea tradition",
+        "text": "In Bosnia and Herzegovina, we drink coffee. It is the backbone of social life. Nowadays, coffee is widely available and affordable. The traditional coffee is called “bosanska kafa” or Bosnian coffee in English. It is similar to what the rest of the world calls the Turkish coffee, a strong coffee served with oddly-shaped sugar cubes. By now, espresso and coffee latte are available everywhere in towns and cities.<br>There is a tea drinking tradition as well. You can also enjoy tea drinking. However, you might be misunderstood if asking for black tea with milk, because people here are not used to it, and do not serve it in proper way. Try the herbal teas instead. There are many different types and they generally have a very nice fragrance. They are often organic and come straight from the forest."
+      },
+      {
+        "title": "Safety",
+        "text": "You are going to Bosnia! Are you sure? Why would you do that? Is it safe there? You cannot come to Bosnia and Herzegovina without having this conversation. Please keep in mind that Bosnia and Herzegovina is one of the safest places in Europe! Violent crime is virtually non-existent. For men and women alike, walking the streets of any town or city at any time of day or night is relatively safe."
+      },
+      {
+        "title": "Do not forget to take along",
+        "text": "Finally, be sure to check your baggage weight limitations with the airline company with which you are travelling. Paying for excess baggage can be very expensive.",
+        "items": [
+          "&#10003; Tickets and insurance documentation",
+          "&#10003; Passport (check the validity of the passport; it should be valid for the entire period of your stay in Bosnia and Herzegovina)",
+          "&#10003; Cash and/or credit card",
+          "&#10003; Name and contact details of the contact person in case of emergency (Agrosym contact: <a href='/contact'>click here</a>)",
+          "&#10003; Personal items that will help you feel at home."
+        ]
+      },
+      {
+        "title": "Everyday language glossary",
+        "text": "Good morning – Dobro jutro<br>Good afternoon – Dobar dan<br>Good evening – Dobro vece<br>Goodbye – Dovidenja<br>Answer – Odgovor<br>Building – Zgrada<br>Direction – Smjer<br>Excuse me – Oprostite<br>Where is (the)...? – Gdje je...?<br>Where do I find...? – Gdje mogu naci...?<br>Bus stop – Autobuska stanica<br>Railway station – Željeznicka stanica<br>Police – Policija<br>Exit – Izlaz<br>Entrance – Ulaz<br>Forbidden – Zabranjeno<br>Hi – Cao<br>How much is it? – Koliko košta?<br>How are you? – Kako ste?<br>Illness – Bolest<br>Location – Mjesto<br>No – Ne<br>Yes – Da<br>Please – Molim<br>Pull – Vuci<br>Push – Gurni<br>Question – Pitanje<br>Square – Trg<br>Street – Ulica<br>Thank you – Hvala<br>Welcome – Dobro došli<br>What is your name? – Kako se zovete?"
+      }
+    ],
+    "fair": {
+      "heading": "“Local products and crafts – Jahorina 2026, 6-7 October 2026",
+      "text": "Dear visitor,<br><br>We live in a country that although small, is full of diversity and interesting for our guests who come from different parts of the world. A country where the mountain and Mediterranean climate intertwines; Plains and mountains; Tents and forests; Mystical orient and progressive west. We live in a country full of natural beauty, rich cultural and historical heritage, kindness, cordiality and hospitality. All this is reason why every year at the beginning of October in Jahorina mountain we gather a large number of guests from all over the world at the International agricultural symposium 'AGROSYM' and Fair of typical and traditional products. “AGROSYM” participants do not come just for the exchange of knowledge. They know that we will present them our culture and tradition and give them opportunity to bring back to their home countries a piece of our country - our traditional and typical products. And we have what to offer, for each one you can find some little thing to take back home. From year to year, we try to increase the number of exhibitors, to represent all the places from Bosnia and Herzegovina and to make a Fair with many different products. At one place during our Fair you can find producers of organic food, traditional products, winemakers, beekeepers, dairies, herbalists, artisans and hand made products. We hope that this Fair will grow as well as our symposium as we have what to show to the broader audience. We are happy to have chance to show our guests from over 80 world countries creativity of our man. We hope that you find something interesting here and that we will meet on Jahorina mountain in the period from 6 to 7 October 2026. <br><br>Your sincerely,<br><br>Fair organizers<br>",
+      "urlText": "Catalogue of exhibitors 2017"
+    },
+    "sponsorship": {
+      "text": "Dear potential sponsor, we invite you to be a partner with us in this event.",
+      "items": [
+        {
+          "heading": "GOLD LEVEL (3000 &euro;)",
+          "children": [
+            "Sponsorship recognition on the Symposium website",
+            "Sponsorship recognition at the Keynote and Plenary Events",
+            "Recognition during awarding ceremony for the best oral and poster presentations",
+            "Sponsorship recognition in the Symposium Book of Proceedings (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium Book of Abstracts (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium programme (Name and/or Logo)",
+            "One full-page advertisement in the Symposium Book of Proceedings",
+            "One full-page advertisement in the Symposium Book of Abstracts",
+            "One full-page advertisement in the Symposium Program",
+            "Promotional stand at the Symposium venue",
+            "Promotional brochure in all Symposium packs",
+            "Logistic support to organize side event (Oral presentation, Round table, Training, Workshop, etc.)",
+            "Other promotional advertisement possibilities upon agreement with organizers"
+          ]
+        },
+        {
+          "heading": "SILVER LEVEL (2000 &euro;)",
+          "children": [
+            "Sponsorship recognition on the Symsposium website",
+            "Sponsorship recognition in the Symposium Book of Proceedings (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium Book of Abstracts (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium programme (Name and/or Logo)",
+            "One full-page advertisement in the Symposium Book of Proceedings",
+            "One full-page advertisement in the Symposium Book of Abstracts",
+            "One full-page advertisement in the Symposium Program",
+            "Promotional stand at the Symposium venue",
+            "Promotional brochure in all Symposium packs",
+            "Oral presentation in a fitting session or session specially designated for sponsors (10 - 15 minutes)"
+          ]
+        },
+        {
+          "heading": "BRONZE LEVEL (1000 &euro;)",
+          "children": [
+            "Sponsorship recognition in the Symposium Book of Proceedings (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium Book of Abstracts (Name and/or Logo)",
+            "Sponsorship recognition in the Symposium Program (Name and/or Logo)",
+            "One full-page advertisement in the Symposium Book Proceedings",
+            "One full-page advertisement in the Symposium Book of Abstracts",
+            "Promotional stand at the Symposium venue",
+            "Promotional brochure in all Symposium packs"
+          ]
+        },
+        {
+          "heading": "OTHER INDIVIDUAL OPTIONS",
+          "children": [
+            "One full-page advertisement in the Symposium Program (e-program and hard copy program), 400 &euro;",
+            "Oral presentation during opening ceremony and keynote speeches (10 - 15 minutes), 800 &euro;",
+            "Oral presentation in a fitting session or session specially designated for sponsors (10 - 15 minutes), 400 &euro;",
+            "Commercial advertisement on official Symposium website, 300 &euro; (until 30th of December 2024)",
+            "Promotional stand at the Symposium venue, 200 &euro;",
+            "Promotional brochure in all Symposium packs, 200 &euro;",
+            "Advertisement in the Book of Abstracts, 150 &euro; for full page, 100 &euro; for half page",
+            "Advertisement in the Book of Proceedings, 150 &euro; for full page, 100 &euro; for half page",
+            "Sponsorship recognition in the Symposium programme (Name and/or Logo), 100 &euro;",
+            "Sponsorship recognition in the Symposium Book of Proceedings (Name and/or Logo), 75 &euro;",
+            "Sponsorship recognition in the Symposium Book of Abstracts (Name and/or Logo), 75 &euro;",
+            "Other promotional advertisement possibilities upon agreement with organizers (logistic support to organize side event - Round table, Training, Workshop, etc.)"
+          ]
+        }
+      ],
+      "alert": "The Letter of Interest should be sent to the Symposium organizers not later than 10<sup>th</sup> of September 2026.",
+      "terms": {
+        "heading": "To serve as a sponsor for the AGROSYM 2026 Symposium, please make your check payable to University of East Sarajevo Symposium account number and email a scan copy of payments to Symposium official email address: <a href='mailto:agrosym2026@gmail.com'>agrosym2026@gmail.com</a>",
+        "items": [
+          {
+            "title": "Broj racuna",
+            "text": "562-099-80950599-31"
+          },
+          {
+            "title": "Organizacioni kod",
+            "text": "1251010; Vrsta prihoda: 731219;"
+          },
+          {
+            "title": "Šifra opštine",
+            "text": "NLB Razvojna banka a.d.Banja Luka"
+          }
+        ],
+        "text": "To answer any questions or provide additional information on how we may work together to ensure our mutual success, please visit <a href='/contact'`>contact page</a>."
+      },
+      "table": {
+        "firstRow": "For payments to BLBABA22 please instruct your bank as follows",
+        "body": [
+          {
+            "row": ["Name of Beneficiary", "UNIVERZITET U ISTOČNOM SARAJEVU"]
+          },
+          {
+            "row": [
+              "Beneficiary's address",
+              "TRG REPUBLIKE SRPSKE 1, Banja Luka"
+            ]
+          },
+          {
+            "row": [
+              "Bank of Beneficiary",
+              "Unicredit bank AD Banja Luka, Ul.Marije Bursac 7, BA-78000 Banjaluka"
+            ]
+          },
+          {
+            "row": ["SWIFT", "BLBABA22"]
+          },
+          {
+            "row": ["Beneficiary's IBAN", "BA39 5517 9048 2033 1166"]
+          }
+        ]
+      }
+    },
+    "excursion": {
+      "text1": "The Symposium organizers organize whole day tour to Visegrad and different areas in the surroundings of Visegrad. Excursion will take place on Thursday, 8 October 2026 and this trip is included in the price of the registration fee.<br>Included: professional tourist guides; boat cruise; lunch (including traditional food); refreshments; and typical Bosnian snacks.",
+      "destinations": [
+        {
+          "title": "Andrictown",
+          "text": "Andrictown (Andrićgrad) is a tourist, cultural, administrative and educational complex. Andrićgrad is a project of a famous film director Emir Kusturica, the stone town inspired by the literary works and characters of Nobel Prize winner Ivo Andric. It’s architecture is a mix of different eras and styles that passed throughout Visegrad history: the Byzantine style, the Ottoman period, the Renaissance, the Classicism. Andrićgrad is one of the biggest tourist attractions in the region, together with UNESCO Mehmed pasa bridge, Drina river boat cruise, and reconstructed narrow gauge tourist railway Visegrad - Mokra Gora.",
+          "imgURL": "andrictown.jpg"
+        },
+        {
+          "title": "Cruise on river Drina",
+          "text": "One-hour cruise with several boats from the Mehmed-pasha Sokolovic’s bridge to thermal stream in the village Sase and back will be organized for AGROSYM 2026 participants. Boat “Lotika” is currently the largest boat on the Drina with a capacity of over 80 passengers and it was built on the Andrićgrad’s building site in less than 5 months. In fact, it was built by the admiral and the captain, father and son, Davor and Nenad Radović, people with long experience in maritime transport and shipbuilding, and it can be also said that they have built the most beautiful and best ship that sails on the Drina river.",
+          "imgURL": "cruise2.jpeg"
+        },
+        {
+          "title": "The bridge on the Drina",
+          "text": "The bridge on the Drina is a heritage of the great vizier Mehmed pasa Sokolovic (in Turkish Sokollu Mehmet Paşa, 1505. or 1506-1579). He is one of the great Osman war generals by origin from Bosnia. He was born in small village Sokolovići in 1505. or 1506, and was a child of Orthodox parents. At the highest peak of his rule, he orders to build the bridge on Drina at Višegrad that no other bridge looks alike. The bridge was built in the period from 1571 to 1577 by at that time the most famous Turkish architect Kodža Mimar Sinan. In 2007. bridge entered UNESCO world heritage list as a bridge with big cultural impact, and also as a best representative of a classical ottoman style in bridge making.",
+          "imgURL": "bridge.jpg"
+        }
+      ],
+      "mainExcursion": "HALF DAY GUIDED POST-CONFERENCE EXCURSION",
+      "price": "(price 30 &euro; per person)",
+      "info": "AGROSYM Symposium organizes a half day guided post-conference excursion to Sarajevo Old Town. Excursion will take place on Friday morning (4 hours), 9<sup>th</sup> of October 2026 and the price is 30 &euro; per person.",
+      "contains": "Included: visit to Sarajevo Old City; visit to spring of the river Bosna; professional tourist guides; refreshments and typical Bosnian snacks.",
+      "imgURL": "sarajevo.jpg",
+      "heading": "Sarajevo Old Town",
+      "text": "Sarajevo is a city in which even strangers can feel at home. This city epitomizes a partial centuries-old struggle against outside influences combined with the absorption of these influences into one of the most diverse cultures in Europe. Indeed, few places on earth feature an Orthodox and a Catholic church, a mosque and a synagogue within easy walking distance of each other. That is why the city today is often referred to as the European Jerusalem. If there were any city in Europe that effortlessly straddles east and west, it is Sarajevo. Here the Byzantine and Ottoman empires of the east and the Roman, Venetian and Austro-Hungarian empires of the west left an indelible mark through culture, traditions and religions.A walk through Sarajevo is a walk through its past. From the oriental Ottoman quarters lined with sweet shops, cafe's and handicraft workshops, to the administrative and cultural centre of Austro-Hungarian times, Sarajevo encompasses the very best of both worlds. The Sarajevo Old Town called 'Bascarsija' may be hard to pronounce but it is certainly one of the most impressive and charming market centers in the country. The word 'Baš-čaršija' literarily means 'main marketplace' and designates the area of market square around the fountain called „sebilj“, and later this name spread on the whole nowadays Old Sarajevo's marketplace. Bascarsija has been a trading and meeting place since the 15th century."
+    },
+    "poster": {
+      "items": [
+        {
+          "heading": "Plant production",
+          "index": "plantProduction"
+        },
+        {
+          "heading": "Plant protection and food safety",
+          "index": "plantProtection"
+        },
+        {
+          "heading": "Organic Agriculture and Agroecology",
+          "index": "organic"
+        },
+        {
+          "heading": "Environment protection and natural resources management",
+          "index": "protection"
+        },
+        {
+          "heading": "Animal husbandry",
+          "index": "animalHusbandry"
+        },
+        {
+          "heading": "Rural development and agro-economy",
+          "index": "ruralDev"
+        },
+        {
+          "heading": "Forestry and agro-forestry",
+          "index": "forestry"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "text": "For any additional information please feel free to contact",
+    "contacts": [
+      {
+        "name": "Dr. IGOR DJURDJIC",
+        "position": "Symposium General secretary",
+        "items": [
+          {
+            "name": "Email",
+            "value": "agrosym2026@gmail.com",
+            "icon": "fa-envelope"
+          },
+          {
+            "name": "Mobile",
+            "value": "+387 65 987 097 (available on Viber and/or WhatsApp)",
+            "icon": "fa-phone"
+          },
+          {
+            "name": "Phone",
+            "value": "+387 57 490 401",
+            "icon": "fa-phone"
+          },
+          {
+            "name": "Fax",
+            "value": "+387 57 342 701",
+            "icon": "fa-fax"
+          },
+          {
+            "name": "Address",
+            "value": "Faculty of Agriculture, University of East Sarajevo,<br>Vuka Karadzica 30, 71123 East Sarajevo,<br>Republic of Srpska, Bosnia and Herzegovina",
+            "icon": "fa-home"
+          }
+        ]
+      }
+    ]
+  },
+  "archive": [
+    {
+      "heading": "Proceedings of 'Agrosym 2010'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2010/"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2011'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2011/"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2012'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2012/"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2013'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2013/"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2014'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2014/"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2015'",
+      "url": "BOOK_OF_PROCEEDINGS_2015"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2016'",
+      "url": "BOOK_OF_PROCEEDINGS_2016 FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2017'",
+      "url": "BOOK_OF_PROCEEDINGS_2017_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2018'",
+      "url": "BOOK_OF_PROCEEDINGS_2018_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2019'",
+      "url": "BOOK_OF_PROCEEDINGS_2019_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2020'",
+      "url": "BOOK_OF_PROCEEDINGS_2020_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2021'",
+      "url": "BOOK_OF_PROCEEDINGS_2021_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2022'",
+      "url": "BOOK_OF_PROCEEDINGS_2022"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2023'",
+      "url": "BOOK_OF_PROCEEDINGS_2023_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2024'",
+      "url": "BOOK_OF_PROCEEDINGS_2024_FINAL"
+    },
+    {
+      "heading": "Proceedings of 'Agrosym 2025'",
+      "url": "BOOK_OF_PROCEEDINGS_2025_FINAL"
+    }
+  ]
+}

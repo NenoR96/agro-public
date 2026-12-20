@@ -1,0 +1,1951 @@
+{
+  "navigation": {
+    "main": [
+      "Početna",
+      "Mjesto održavanja",
+      "O Agrosymu",
+      "Važne informacije",
+      "Arhiva",
+      "Kontakt"
+    ],
+    "about": [
+      "O Agrosymu",
+      "Programske oblasti",
+      "Organizatori",
+      "Organizacioni odbor",
+      "Uvodni referati",
+      "Program"
+    ],
+    "important": [
+      "Online registracija",
+      "Poziv za radove",
+      "Važni datumi",
+      "Kotizacija",
+      "Smještaj",
+      "Instrukcije za autore"
+    ],
+    "subNav": {
+      "notice": "Važno obavještenje"
+    },
+    "header": {
+      "heading": "XVII Medjunarodni poljoprivredni simpozijum",
+      "text1": "6-9. oktobar 2026, Bosna i Herzegovina",
+      "coming": "Održava se za"
+    },
+    "footer": {
+      "text1": "Strateški Partneri",
+      "text2": "Media Partneri"
+    }
+  },
+  "home": {
+    "carousel": [
+      "Ekskurzija",
+      "Turističke informacije",
+      "Sajam tradicionalnih proizvoda"
+    ],
+    "headers": [
+      "Međunarodni Polјoprivredni Simpozijum „AGROSYM“",
+      "Kako doći na Jahorinu iz različitih pravaca?"
+    ],
+    "sidebar": [
+      "Poslednje obavještenje",
+      "Poster Sekcija",
+      "Praktične informacije",
+      "Galerija",
+      "Sponzorstvo"
+    ],
+    "body": "AGROSYM je, već sedamnaestu godinu, godišnja platforma za međunarodnu naučnu raspravu o polјoprivredi, prehrani, ruralnom razvoju, šumarstvu i ekologiji. AGROSYM predstavlјa dobru priliku za razmjenu ideja, jačanje postojećih i stvaranje novih akademskih mreža, kao i za podsticanje dijaloga između akademske zajednice, javnih institucija, privatnog sektora i organizacija civilnog društva po pitanju najnovijih globalnih i regionalnih trendova u agro-prehrambenom sektoru. Važno je naglasiti da naučni odbor čine naučnici sa svih kontinenata, a to ovom skup daje snažan međunarodni pečat i naučni kredibilitet. Agrosym obuhvata sljedeća tematska područja: biljna proizvodnja, zaštita bilja i sigurnost hrane, organska poljoprivreda, zaštita okoline i upravljanje prirodnim resursima, stočarstvo, ruralni razvoj i agroekonomija, šumarstvo i poljoprivredno šumarstvo. Multidisciplinarni ishodi i rezultati dobijeni tokom AGROSYM-a doprinijeće širenju znanja i dobrih praksi svim akterima poljoprivredno-prehrambenog lanca (npr. poljoprivrednicima, ekstenzivnim agentima, istraživačima, predstavnicima političkog života), kao i široj javnosti o važnosti poljoprivrede i prehrambene nauke, kao jedno od najvažnijih strateških područja mnogih nacionalnih strategija."
+  },
+  "symposium": {
+    "heading": "Mjesto održavanja",
+    "text": "Vučko Hotel Jahorina je moderan hotel sa 4 zvjezdice sa bogatom ponudom različitih sadržaja u toku cijele godine. Zauzima centralno mjesto u ski centru Jahorina. Nalazi se na 1550 m nadmorske visine, 25km udaljen od Sarajeva. Aparthotel 'Vučko' nastavio je tradiciju ekskluzivnog hotela izgrađenog za Olimpijske igre u Sarajevu 'Zimske '84.' 'Vučko' je nazvan po zvaničnoj maskoti XIV Zimskih olimpijskih igara, osmišljen je za smještaj VIP gostiju, a među prvim gostima 'Vučka' bili su švedski kralj Gustav, Huan Antonio Samaran (predsjednik Olimpijskog međunarodnog komiteta 1980-2001) i drugi visoki zvaničnici iz cijelog svijeta. Kompletan enterijer i namještaj u hotelu je originalno dizajniran i izrađen od punog drveta. Svaka soba posjeduje telefonsku liniju, brzu internet konekciju, kablovsku televiziju sa domaćim i satelitskim programima, sef, mini bar. Hotel je klimatizovan. Jelovnik predstavlja odabranu kombinaciju jela iz nacionalne i regionalne kuhinje, povezujući srpsku i bosansku, francusku i italijansku. Gostima hotela Vučko na raspolaganju su bazen, sauna, parno kupatilo, džakuzi i razne vrste masaža. Od ostalih sadržaja izdvajamo: Room servis, animacija za djecu, Wi-Fi dostupan u cijelom hotelu, usluge čuvanja djece podzemni parking, iznajmljivanje i servis skija, školu skijanja, prodavnicu skijaške opreme, prodavnica ručno-rađenih originalnih suvenira, konferencijske dvorane, proctor za tenis, košarku, nogomet, rukomet, odbojkaško igralište, a dozvoljeni su i kućni ljubimci, kao I ostale specijalne usluge na zahtjev."
+  },
+  "about": {
+    "agrosym": {
+      "heading": "Međunarodni Polјoprivredni Simpozijum „AGROSYM“",
+      "text1": "AGROSYM je, već dvanaestu godinu, godišnja platforma za međunarodnu naučnu raspravu o polјoprivredi, prehrani, ruralnom razvoju, šumarstvu i ekologiji. AGROSYM predstavlјa dobru priliku za razmjenu ideja, jačanje postojećih i stvaranje novih akademskih mreža, kao i za podsticanje dijaloga između akademske zajednice, javnih institucija, privatnog sektora i organizacija civilnog društva po pitanju najnovijih globalnih i regionalnih trendova u agro-prehrambenom sektoru. Važno je naglasiti da naučni odbor čine naučnici sa svih kontinenata, a to ovom skup daje snažan međunarodni pečat i naučni kredibilitet. <br> Agrosym obuhvata sljedeća tematska područja: biljna proizvodnja, zaštita bilja i sigurnost hrane, organska poljoprivreda, zaštita okoline i upravljanje prirodnim resursima, stočarstvo, ruralni razvoj i agroekonomija, šumarstvo i poljoprivredno šumarstvo. Multidisciplinarni ishodi i rezultati dobijeni tokom AGROSYM-a doprinijeće širenju znanja i dobrih praksi svim akterima poljoprivredno-prehrambenog lanca (npr. poljoprivrednicima, ekstenzivnim agentima, istraživačima, predstavnicima političkog života), kao i široj javnosti o važnosti poljoprivrede i prehrambene nauke, kao jedno od najvažnijih strateških područja mnogih nacionalnih strategija.",
+      "important": "VAŽNO: ",
+      "text2": " Deseti po redu, „AGROSYM 2019“, je bio fokusiran na sedam tematskih oblasti: bilјna proizvodnja, zaštita bilјa i bezbjednost hrane, organska polјoprivreda, zaštita životne sredine i upravlјanje prirodnim resursima, stočarstvo, ruralni razvoj i agroekonomija, i šumarstvo. Za četiri dana trajanja, „AGROSYM 2019“ je posjetilo više od 1000 učesnika (3-6. oktobar 2019. godine) a predstavljeno je preko 1000 radova iz 85 zemalja svijeta (lista zemalja učesnika dostupna <a href='/documents/List%20of%20countries%20-%20AGROSYM%202019.pdf'>ovdje</a>).",
+      "text3": "Službeni jezik Simpozijuma AGROSYM je engleski.<br><span style='text-decoration: underline;'>Svi abstrakti i kompletni radovi se recenziraju.</span>"
+    },
+    "topics": [
+      {
+        "heading": "Biljna proizvodnja",
+        "topic": "hortikultura; vinogradarstvo i vinarstvo; voćarstvo; ratarske kulture; žitarice, ukrasno, aromatično i ljekovito bilјe; livadarstvo i pašnjaštvo; agronomija; botanika i fitocenologija; fiziologija bilјaka; genetika i oplemenjivanje; proizvodnja sjemena i sadnog materijala; ishrana i đubrenje; obrada; mehanizacija."
+      },
+      {
+        "heading": "Zaštita bilja i bezbjednost hrane",
+        "topic": "integralna zaštita (bakterije, glјivice, virusi, virus kao agenti, nematode, insekti, grinje); biološka kontrola; tehnologija hrane; bezbjednost hrane; bilјni biotički i abiotički poremećaji; biljna tolerancija i otpornost; kontrola korova; karantinske bolesti; rezidue pesticida; Pesticidna rezistentnost; kontaminanti u hrani; sertifikacija biljnih vrsta; berba, sortiranje, pakovanje i čuvanje poljoprivrednih proizvoda."
+      },
+      {
+        "heading": "Organska poljoprivreda i agroekologija",
+        "topic": "proizvodne tehnike; agro-ekologija, plodnost zemljišta (pokrivni usjev, mulč, kompost); standardi; zakonodavstvo; inspekcija; sertifikacija, akreditacija i obilježavanje; marketing organskih polјoprivredno-prehrambenih proizvoda."
+      },
+      {
+        "heading": "Zaštita životne sredine i upravlјanje prirodnim resursima",
+        "topic": "konzervacije zemljišta i voda; upravljanje vodnim i zemljišnim resursima; održivo upravljanje u slivovima; upravljanje agro-ekosistemima, biodiverzitet; uređenje i upravljanje krajolikom; navodnjavanje i odvodnjavanje; pedologija; agro-meteorologija; erozija zemljišta; pronos nanosa; protiverozioni radovi; uredjenje bujica; način korišćenja zemljišta i klimatske promjene; degradacije zemljišta i dezertifikacija; salinitet; zemljište-voda-biljka-atmosfera; uticaji proizvodnje i potrošnje hrane na životnu sredinu; sistemi za prečišćavanje otpadnih voda; multifunkcionalnost; biogoriva/biodizeli i obnovljivi izvori energije; primjena računarsko-grafičkih metoda; robotika i automatizacija; digitalna poljoprivreda, održivo korišćenje i modeliranje; politike vezane za zaštitu životne sredine i upravljanje prirodnim resursima."
+      },
+      {
+        "heading": "Stočarstvo",
+        "topic": "stočarska proizvodnja i peradarstvo; zdravlјe životinja i zoonoze; fiziologija; ishrana; dobrobiti životinja; sigurnost proizvoda životinjskog porijekla; epidemiologija; biosigurnost; veterinarstvo; genetika i oplemenjivanje; pčelarstvo; ispaša; lovstvo; ribarstvo i biologija mora; pčelarstvo."
+      },
+      {
+        "heading": "Ruralni razvoj i agroekonomija",
+        "topic": "ruralna politika; organizacija i ekonomika poljoprivrede; upravlјanje; diversifikacije ruralne ekonomije; ruralne finansije; zelena ekonomija; seoski turizam; društveno uključivanje; socijalni kapital i ruralne institucije; ruralne usluge; ruralna sociologija; ruralno-urbane interakcije; urbana i peri-urbana poljoprivreda; lokalni, teritorijalni i prostorni razvoj; inovacije ruralnog sistema; digitalizacija i digitalna poljoprivreda; umjetna inteligencija u poljoprivredi; informaciono-komunikacione tehnologije u poljoprivredi; seoska mreža i klasteri; organizacija lanca hrane; valorizacija tipičnih i tradicionalnih proizvoda; rodna pitanja; polјoprivredne savjetodavne i stručne službe; seoska otpornost, siromaštvo i ranjivost; osiguranje i menadžment rizika u poljoprivredi; lanci vrijednosti hrane; lanci snabdevanja hranom; Hrana 4.0; održljivost i otpornost u agro-prehrambenim sistemima. "
+      },
+      {
+        "heading": "Šumarstvo i agrošumarstvo",
+        "topic": "šuma i klimatske promjene; šumarstvo 4.0; globalne promjene u šumarstvu; genetika; oplemenjivanje i fiziologija šumskih i ukrasnih biljnih vrsta; gajenje šuma; sjemenarstvo; proizvodnja sadnog materijala; krčenje šuma; pošumljavanje; zaštita šuma; šumski požari; gazdovanje šumama; iskoriščavanje šuma; šumska transposrtna sredstva; šumarska politika i ekonomija; proizvodnja i korišćenje biomase; zasadi šumskog drveća i zaštiti životne sredine; urbane šume; upravljanje predjelima; agrošumarski sistemi; turizam i rekreacija; šumske ekosistemske usluge."
+      }
+    ],
+    "topicsAlert": "Primljeni radovi koji nisu direktno obuhvaćeni navedenim sekcijama, a spadaju u područje poljoprivrede, prehrane, ruralnog razvoja i šumarstva će biti uvršteni u jednu od postojećih sekcija prema temi dospjelog rada ili će se formirati nova sekcija.",
+    "organizers": [
+      {
+        "imgUrl": "../../../../assets/images/organizers/pof.png",
+        "url": "http://www.pof.ues.rs.ba/en/home/",
+        "heading": "Univerzitet u Istočnom Sarajevu, Poljoprivredni fakultet, Bosna i Hercegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/agrifbg.png",
+        "url": "http://www.agrif.bg.ac.rs/",
+        "heading": "Univerzitet u Beogradu, Poljoprivredni fakultet, Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/CIHEAM-BARI_RVB.png",
+        "url": "http://www.iamb.it",
+        "heading": "Mediteranski Agronomski Institut u Bariju (CIHEAM - IAMB) Italija"
+      }
+    ],
+    "collaboratorsText": "Suorganizatori",
+    "collaborators": [
+      {
+        "imgUrl": "../../../../assets/images/organizers/iserd.png",
+        "url": "http://www.iserd.net/",
+        "heading": "Međunarodna asocijacija za zaštittu životne sredine i ruralni razvoj, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb_B.EN.A.jpg",
+        "url": "http://www.benaweb.gr/",
+        "heading": "Balkanska Asocijacija za zaštitu životne sredine (B.EN.A), Grčka"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/boku.png",
+        "url": "https://www.boku.ac.at/en/",
+        "heading": "Centar za razvojna istraživanja, Univerzitet za prirodne nauke i resurse, (BOKU), Austrija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/pgatu.jpg",
+        "url": "http://pgsha.ru/en/today/",
+        "heading": "Državni Agro-tehnološki Univerzitet, Perm, Rusija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/voronezh.png",
+        "url": "http://eng.vsau.ru/",
+        "heading": "Voronjež Državni Poljoprivredni Univerzitet, Rusija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/japanlogo.jpg",
+        "url": "https://www.nodai.ac.jp/english/",
+        "heading": "Tokijski Poljoprivredni Univerzitet, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/jiangsu.png",
+        "url": "http://www.jstu.edu.cn",
+        "heading": "Jiangsu Univerzitet, Narodna Republika Kina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/shinsu.png",
+        "url": "https://www.shinshu-u.ac.jp/english/",
+        "heading": "Shinshu Univerzitet, Japan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/greecelogo.jfif",
+        "url": "https://www.uowm.gr/en/ ",
+        "heading": "Poljoprivredni fakultet, Univerzitet Zapadne Makedonije, Grčka"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/arid.png",
+        "url": "https://www.uaar.edu.pk/index.php",
+        "heading": "Poljoprivredni Univerzitet Arid, Rawalpindi, Pakistan"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/meknes.jpg",
+        "url": "https://www.enameknes.ac.ma/",
+        "heading": "Nacionalna poljoprivredna škola, Meknes, Maroko"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/eunors%20logo.jpg",
+        "url": "http://eunors.org/?lang=en",
+        "heading": "Evropska mreža preduzetništva Republike Srpske (EUNORS)"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/akdeniz.png",
+        "url": "http://ziraat.akdeniz.edu.tr/",
+        "heading": "Poljoprivredni fakultet, Univerzitet Akdeniz - Antalija, Turska"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/selcuk.png",
+        "url": "http://www.selcuk.edu.tr/",
+        "heading": "Selçuk Univerzitet, Turska"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/unict.png",
+        "url": "https://www.di3a.unict.it/en",
+        "heading": "Departman za poljoprivredu, hranu i okoliš, Univerzitet u Kataniji, Italija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/usamv.png",
+        "url": "http://www.usamv.ro/en/",
+        "heading": "Univerzitet poljoprivrednih nauka i veterine iz Bukuresta, Rumunija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Slovaknitra.jpg",
+        "url": "http://www.uniag.sk/en/",
+        "heading": "Slovački poljoprivredni Univerzitet iz Nitre, Slovačka"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/uipve.png",
+        "url": "https://sops.gov.ua/en/",
+        "heading": "Ukrajinski institut za ispitivanje biljnih sorti, Kijev, Ukrajina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/nubip.png",
+        "url": "https://nubip.edu.ua/en",
+        "heading": "Nacionalni Univerzitet za prirodne nauke i životnu sredinu, Kijev, Ukrajina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Valahia_Targoviste.jpg",
+        "url": "https://www.valahia.ro/en/",
+        "heading": "Valahia Univerzitet iz Targovišta, Rumunija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logonaas.png",
+        "url": "http://en.naas.gov.ua/ustanovy/national-scientific-centre-institute-of-agriculture-of-the-national-academy-of-agrarian-sciences-of-/",
+        "heading": "Nacionalni naučni centar 'NAAS' poljoprivredni institut, Kijev, Ukrajina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo_green.png",
+        "url": "http://en.spbftu.ru/",
+        "heading": "Državni šumarsko-tehnički Univerzitet iz Sankt Petersburga, Rusija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/northwest.jpg",
+        "url": "https://english.nwu.edu.cn/",
+        "heading": "Northwest Normal Univerzitet, Narodna Republika Kina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo%20UV.jpg",
+        "url": "http://www.uv.es/uvweb/college/en/university-valencia-1285845048380.html",
+        "heading": "Univerzitet u Valensiji, Španija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/egipat.png",
+        "url": "http://www.agr.cu.edu.eg/langs/",
+        "heading": "Poljoprivredni fakultet, Univerzitet u Kairu, Egipat"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/TMU%20English%20Logo.jpg",
+        "url": "http://www.modares.ac.ir/en/",
+        "heading": "Tarbiat Modares Univerzitet, Iran"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/mehico.png",
+        "url": "https://chapingo.mx/web/",
+        "heading": "Autonomni Univerzitet Chapingo, Meksiko"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/cangzhou.jpg",
+        "url": "http://caztc.admissions.cn/",
+        "heading": "Cangzhou Normal Univerzitet, Narodna Republika Kina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Perugia.png",
+        "url": "http://dsa3.unipg.it/",
+        "heading": "Univerzitet u Perudji, Departman za poljoprivredu, hranu i prirodne nauke"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/isatunis.png",
+        "url": "http://www.isa-cm.agrinet.tn/index.php?lang=en",
+        "heading": "Viši institut za Agronomiju, Chott Mariem-Sousse, Tunis"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/yekta.jpg",
+        "url": "http://wmsi.ir/index.php?slc_lang=en&amp;sid=1",
+        "heading": "Društvo za upravljanje vodama, Iran"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/IAS.png",
+        "url": "https://www.ias.bg/english/index_en.html",
+        "heading": "Institut za stočarstvo - Kostinbrod, Bugarska"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/joseph_ki_zerbo.png",
+        "url": "https://www.ujkz.bf/",
+        "heading": "Univerzitet Joseph Ki-Zerbo, Burkina Faso"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/uam_logo_seul.png",
+        "url": "https://www.uam.edu.ne/",
+        "heading": "Univerzitet Abdou Moumouni, Niger"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/SEASN.png",
+        "url": "https://www.seasn.com.hr/en/home",
+        "heading": "MSS-JE - Mreža savjetodavnih službi Jugoistočne Europe, Hrvatska"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ekonomski-fakultet-brcko-logo.png",
+        "url": "http://www.efb.ues.rs.ba/lat/index.php",
+        "heading": "Ekonomski fakultet Brčko, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo.gif",
+        "url": "http://www.btf.ucg.ac.me",
+        "heading": "Biotehnički Fakultet, Univerzitet Crne Gore, Crna Gora"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/agronomski_zagreb.png",
+        "url": "https://www.agr.unizg.hr/",
+        "heading": "Agronomski fakultet Sveučilišta u Zagrebu, Hrvatska"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ifvc_rgb.png",
+        "url": "http://www.nsseme.com/en/",
+        "heading": "Institut za ratarstvo i povrtarstvo, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logosum.png",
+        "url": "http://www.ilfe.org/",
+        "heading": "Institut za nizijsko šumarstvo i životnu sredinu, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/ipnlogo.jpg",
+        "url": "http://psss.rs/page.php?63",
+        "heading": "Institut za Primjenu Nauke u Poljoprivredi, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logo_institut_2013.gif",
+        "url": "http://www.poljinstrs.org/en/",
+        "heading": "Poljoprivredni Institut Republike Srpske - Banja Luka, Bosna i Hercegovina"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/instzemun.jpg",
+        "url": "http://www.mrizp.rs",
+        "heading": "Institut za kukuruz “Zemun Polje”, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/fakultet-poljo.jpg",
+        "url": "http://polj.uns.ac.rs/en",
+        "heading": "Poljoprivredni fakultet, Univerzitet u Novom Sadu"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/logoukim.png",
+        "url": "http://istoc.ukim.edu.mk/?lang=en",
+        "heading": "Institut za stocarstvo, Univerzitet „Sv. Kiril i Metodije” , Skoplje, Makedonija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb-AINS.png",
+        "url": "http://www.ains.rs/",
+        "heading": "Akademija inženjerskih nauka Srbije, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/NDAB-Grb.jpg",
+        "url": "http://bsaae.bg.ac.rs/index.php?option=com_content&amp;view=article&amp;id=28:ndaeb-bsaae&amp;catid=2:uncategorised&amp;Itemid=131&amp;lang=en",
+        "heading": "Naučno društvo agrarnih ekonomista Balkana, Republika Srbija"
+      },
+      {
+        "imgUrl": "../../../../assets/images/organizers/Grb_IEP.png",
+        "url": "http://www.iep.bg.ac.rs",
+        "heading": "Institut za ekonomiku poljoprivrede, Republika Srbija"
+      }
+    ],
+    "committees": [
+      {
+        "heading": "Počasni odbor",
+        "people": [
+          {
+            "header": "Predsjednik",
+            "title": "Prof. dr. Dušan Kovačević",
+            "text": "Počasni predsednik Poljoprivrednog simpozijuma AGROSYM, Srbija"
+          },
+          {
+            "title": "Mr. Anđelka Kuzmić",
+            "text": "Ministar poljoprivrede vodoprivrede i šumarstva Republike Srpske, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr. Draga Mastilović",
+            "text": "Ministar za naučnotehnološki razvoj, visoko obrazovanje i informaciono društvo Republike Srpske, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Mario T. Tabucanon",
+            "text": "Predsjednik medjunarodne asocijacije za životnu sredinu i ruralni razvoj (ISERD), Japan"
+          },
+          {
+            "title": "Prof. dr Milan Kulić",
+            "text": "Rektor Univerziteta u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Vladan Bogdanović",
+            "text": "Dekan Poljoprivredni fakultet, Univerzitet u Beogradu, Republika Srbija"
+          },
+          {
+            "title": "Dr. Biagio De Terlizzi",
+            "text": "Direktor Mediteranskog Agronomskog Instituta u Bariju, Italija"
+          },
+          {
+            "title": "Prof. Dr. Hüseyin YILMAZ",
+            "text": "Rektor Selcuk Univerziteta, Turska"
+          },
+          {
+            "title": "Prof. dr Aleksey Andreev",
+            "text": "Rektor Državne poljoprivredne akademije iz Perma, Rusija"
+          },
+          {
+            "title": "Prof. dr Nikolay I. Bukhtoyarov",
+            "text": "Rektor Državnog Poljoprivrednog Univerziteta iz Voronježa, Rusija"
+          },
+          {
+            "title": "Prof. dr Antanas Maziliauskas",
+            "text": "Rektor Vytautas Magnus Univerziteta, Kaunas, Litvanija"
+          },
+          {
+            "title": "Prof. dr Alexander Agibalov",
+            "text": "Rektor Voronješkog državnog poljoprivrednog sveučilišta nazvanog po Petru Velikom, Rusija"
+          },
+          {
+            "title": "Prof. dr Xing Weihong",
+            "text": "Predsjednik Sveučilišta Jiangsu, Narodna Republika Kina"
+          },
+          {
+            "title": "Prof. dr Barbara Hinterstoisser",
+            "text": "Prorektor Univerziteta za prirodne nauke i resurse, (BOKU), Austrija"
+          },
+          {
+            "title": "Prof. dr José Sergio Barrales Domínguez",
+            "text": "Rektor Autonomnog Univerziteta Chapingo, Meksiko"
+          },
+          {
+            "title": "Doc. Ing. Klaudia Halászová",
+            "text": "Rektor Slovačkog poljoprivrednog Univerziteta iz Nitre, Slovačka"
+          },
+          {
+            "title": "Prof. dr Calin D. Oros",
+            "text": "Rektor Valahia Univerziteta iz Targovišta, Rumunija"
+          },
+          {
+            "title": "Prof. dr Viktor Kaminskyi",
+            "text": "Direktor Nacionalnog naučnog centra 'NAAS', Poljoprivredni institut, Kijev, Ukrajina"
+          },
+          {
+            "title": "Dr. Igor Hrovatič",
+            "text": "Predsjednik mreže savjetodavnih službi Jugoistočne Europe, Hrvatska"
+          },
+          {
+            "title": "Prof. dr Francesco Tei",
+            "text": "Direktor departmana za poljoprivredu, hranu i prirodne nauke, Univerzitet u Perudji"
+          },
+          {
+            "title": "Prof. dr Katerina Melfou",
+            "text": "Dekan Univerziteta poljoprivrede, Univerzitet Zapadne Makedonije, Grčka"
+          },
+          {
+            "title": "Prof. dr. Sorin Mihai Cimpeanu",
+            "text": "Rektor Univerziteta poljoprivrednih nauka i veterine, Bukurešt, Rumunija"
+          },
+          {
+            "title": "Prof. dr. Sorin Mihai Cimpeanu",
+            "text": "Prorektor Univerziteta Shinshu, Japan"
+          },
+          {
+            "title": "Prof. dr Amr Ahmed Mostafa",
+            "text": "Dekan Poljoprivrednog Fakulteta, Univerzitet u Kairu, Egipat"
+          },
+          {
+            "title": "Prof. dr Davut Karayel",
+            "text": "Dekan Poljoprivrednog Fakulteta, Univerzitet Akdeniz - Antalija, Turska"
+          },
+          {
+            "title": "Prof. Dr EGUCHI Fumio",
+            "text": "Rektor Tokijskog poljoprivrednog univerziteta, Japan"
+          },
+          {
+            "title": "Prof. dr Muhammad Naeem",
+            "text": "Prorektor Aridskog poljoprivrednog univerziteta, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Zhang Zhanping",
+            "text": "Predsjednik Cangzhou Normal univerziteta, Narodna Republika Kina"
+          },
+          {
+            "title": "Prof. dr Wang Zhanren",
+            "text": "Predsjednik Nortwest Normal University, Narodna Republika Kina"
+          },
+          {
+            "title": "Dr Chokri Thabet",
+            "text": "Direktor Višeg Instituta za Agronomiju Chott Meriem, Sousse, Tunis"
+          },
+          {
+            "title": "Prof. dr Seyed Hamidreza Sadeghi",
+            "text": "Predsjednik društva za upravljanje vodama Irana, Iran"
+          },
+          {
+            "title": "Prof. Jean-Francois Silas Kobiane",
+            "text": "Predsjednik univerziteta Joseph Ki-Zerbo, Burkina Faso"
+          },
+          {
+            "title": "Prof. dr Maya Ignatova",
+            "text": "Direktor Instituta za stočarstvo - Kostinbrod, Bugarska"
+          },
+          {
+            "title": "Prof. dr Srdjan Lalić",
+            "text": "Dekan Ekonomskog fakulteta Brčko, Univerzitet u Ist. Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Mirza Dautbašić",
+            "text": "Dekan Šumarskog Fakulteta, Univerzitet u Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Božidarka Marković",
+            "text": "Dekan Biotehničkog Fakulteta, Univerzitet Crne Gore, Crna Gora"
+          },
+          {
+            "title": "Prof dr Rade Jovanović",
+            "text": "Direktor Instituta za primjenu nauke u poljoprivredi, Republika Srbija"
+          },
+          {
+            "title": "Prof dr Saša Orlović",
+            "text": "Direktor Instituta za nizijsko šumarstvo i životnu sredinu, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Branko Kovačević",
+            "text": "Predsjednik Akademije inženjerskih nauka Srbije, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Vojislav Trkulja",
+            "text": "Direktor Poljoprivrednog instituta Republike Srpske, Banja Luka, Bosna i Hercegovina "
+          },
+          {
+            "title": "Dr. Miodrag Tolimir",
+            "text": "Direktor Instituta za kukuruz “Zemun Polje”, Republika Srbija"
+          },
+          {
+            "title": "Dr Svetlana Balešević-Tubić",
+            "text": "Direktor Instituta za ratarstvo i povrtarstvo, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Nenad Magazin",
+            "text": "Dekan Poljoprivredni Fakultet, Univerzitet u Novom Sadu, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Rodne Nastova",
+            "text": "Direktor Instituta za stočarstvo, Skoplje, Makedonija"
+          },
+          {
+            "title": "Prof. dr Radovan Pejanovic",
+            "text": "Predsjednik Naučnog društva agrarnih ekonomista Balkana, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Jonel Subić",
+            "text": "Direktor Instituta za ekonomiku poljoprivrede, Republika Srbija"
+          }
+        ]
+      },
+      {
+        "heading": "Naučni odbor",
+        "people": [
+          {
+            "header": "Predsjednik",
+            "title": "Dr. Hamid El Bilali",
+            "text": "Mediteranski agronomski institut u Bariju, Italija"
+          },
+          {
+            "header": "Potpredsjednik",
+            "title": "Prof. dr Siniša Berjan",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "header": "Potpredsjednik",
+            "title": "Prof. dr Željko Dolijanović",
+            "text": "Poljoprivredni fakultet, Univerzitet u Beogradu, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Andreas Melcher",
+            "text": "Centar za razvojna istraživanja, Univerzitet za prirodne nauke i resurse, (BOKU), Austrija"
+          },
+          {
+            "title": "Prof. dr Tatiana Sivkova",
+            "text": "Fakultet Veterinarske Medicine i Zootehnike, državna poljoprivredna akademija, Perm, Rusija"
+          },
+          {
+            "title": "Prof. dr William H. Meyers",
+            "text": "Profesor poljoprivredne i primjenjene ekonomije, Univerzitet u Misuriju, SAD"
+          },
+          {
+            "title": "Prof. dr John Brayden",
+            "text": "Norveški poljoprivredni ekonomski institut (NILF), Norveška"
+          },
+          {
+            "title": "Prof. dr Steve Quarie",
+            "text": "Gostujući profesor, Fakultet za biologiju, Univerzitet u Njukaslu, Engleska"
+          },
+          {
+            "title": "Prof. dr Thomas G. Johnson",
+            "text": "Univerzitet u Misuriju – Kolumbija, SAD"
+          },
+          {
+            "title": "Prof. dr Fokion Papathanasiou",
+            "text": "Škola poljoprivrednih znanosti, Univerzitet Zapadne Makedonije, Grčka"
+          },
+          {
+            "title": "Prof. dr Dieter Trautz",
+            "text": "Univerzitet primjenjenih nauka, Njemačka"
+          },
+          {
+            "title": "Prof. dr Machito Mihara",
+            "text": "Poljoprivredni Univerzitet u Tokiju, Japan"
+          },
+          {
+            "title": "Prof. dr Markus Schermer",
+            "text": "Departman za Sociologiju, Univerzitet Insbruk, Austrija"
+          },
+          {
+            "title": "Prof. dr Carmelo Rapisalda",
+            "text": "Departman za poljoprivredu, hranu i životnu sredinu; Univerzitet u Kataniji, Italija"
+          },
+          {
+            "title": "Prof. dr Jorge Batlle-Sales",
+            "text": "Departman za Biologiju, Univerzitet u Valensiji, Španija"
+          },
+          {
+            "title": "Prof. dr Sergei Eliseev",
+            "text": "Permski državni agrotehnološki univerzitet, Rusija"
+          },
+          {
+            "title": "Prof. dr Richard Barichello",
+            "text": "Fakultet za zemljište i prehranu, Univerzitet iz Britanske Kolumbije, Kanada"
+          },
+          {
+            "title": "Prof. dr Dani Shtienberg",
+            "text": "Departman za bolesti biljaka i korove, ARO, Volcani Centar, Bet Dagan, Izrael"
+          },
+          {
+            "title": "Prof. dr Aleksej Lukin",
+            "text": "Državni Poljoprivredni Univerzitet iz Voronježa, Rusija"
+          },
+          {
+            "title": "Prof. dr Matteo Vittuari",
+            "text": "Poljoprivredni fakultet, Univerzitet u Bolonji, Italija"
+          },
+          {
+            "title": "Prof. Katsuharu Saito",
+            "text": "Poljoprivredni fakultet, Univerzitet Shinshu, Japan"
+          },
+          {
+            "title": "Prof. dr. Ebrahim Sepehr",
+            "text": "Poljoprivredni fakultet, Univerzitet Urmia, Iran"
+          },
+          {
+            "title": "Prof. dr. Andrea Criscione",
+            "text": "Departman za poljoprivredu, hranu i životnu sredinu, Univerzitet u Kataniji, Italija"
+          },
+          {
+            "title": "Prof. Giorgio Testa",
+            "text": "Departman za poljoprivredu, hranu i životnu sredinu, Univerzitet u Kataniji, Italija"
+          },
+          {
+            "title": "Prof. Gabriella Vindigni",
+            "text": "Departman za poljoprivredu, hranu i životnu sredinu, Univerzitet u Kataniji, Italija"
+          },
+          {
+            "title": "Prof. dr Seyed Mohsen Hosseini",
+            "text": "Fakultet za upravljanje prirodnim resursima, Tarbiat Modares Univerzitet, Iran"
+          },
+          {
+            "title": "Prof. dr Ardian Maci",
+            "text": "Fakultet Poljoprivrede i životne sredine, Poljoprivredni Univerzitet u Tirani, Albanija"
+          },
+          {
+            "title": "Prof. dr Regucivilla A. Pobar",
+            "text": "Bohol Državni Univerzitet Filipini"
+          },
+          {
+            "title": "Dr. Bilal Saeed Khan",
+            "text": "Poljoprivredni Univerzitet, Faisalabad, Punjab, Pakistan"
+          },
+          {
+            "title": "Prof. dr Azeem Khalid",
+            "text": "Poljoprivredni Univerzitet Arid, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Aayesha Riaz",
+            "text": "Poljoprivredni Univerzitet Arid, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Munir Ahmad",
+            "text": "Poljoprivredni Univerzitet Arid, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Sudheer Kundukulangara Pulissery",
+            "text": "Kerala Poljoprivredni Univerzitet, Indija"
+          },
+          {
+            "title": "Prof. dr EPN Udayakumara",
+            "text": "Fakultet primjenjenih nauka, Univerzitet Sabaragamuwa, Šrilanka"
+          },
+          {
+            "title": "Prof. dr Vladimir Smutný",
+            "text": "Mendelov Univerzitet, Poljoprivredni Fakultet, Češka Republika"
+          },
+          {
+            "title": "Prof. dr Franc Bavec",
+            "text": "Poljoprivredni fakultet, Maribor, Slovenija"
+          },
+          {
+            "title": "Prof. dr Natalija Bogdanov",
+            "text": "Poljoprivredni fakultet, Univerzitet u Beogradu, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Mohsen Boubaker",
+            "text": "Viši Institut za Agronomiju Chott Meriem, Sousse, Tunis"
+          },
+          {
+            "title": "Prof. dr Francesco Porcelli",
+            "text": "Univerzitet u Bariju Aldo Moro, Italija"
+          },
+          {
+            "title": "Prof. dr Vasilije Isajev",
+            "text": "Šumarski fakultet, Univerzitet u Beogradu, Srbija"
+          },
+          {
+            "title": "Prof. dr Elazar Fallik",
+            "text": "Poljoprivredna istraživačka organizacija (ARO), Volcani, Izrael"
+          },
+          {
+            "title": "Prof. dr Junaid Alam Memon",
+            "text": "Pakistanski Institut za razvoj ekonomije, Pakistan"
+          },
+          {
+            "title": "Prof. Aziz Abouabdillah",
+            "text": "Nacionalna poljoprivredna škola, Meknes, Maroko"
+          },
+          {
+            "title": "Prof. dr Hiromu Okazawa",
+            "text": "Fakultet za zaštitu životne sredine, Poljoprivredni Univerzitet u Tokiju, Japan"
+          },
+          {
+            "title": "Prof. dr Pandi Zdruli",
+            "text": "Katedre za zemljište i vode; IAMB, Italija"
+          },
+          {
+            "title": "Prof. dr Mladen Todorović",
+            "text": "Katedre za zemljište i vode; IAMB, Italija"
+          },
+          {
+            "title": "Prof. dr Aleksejs Zacepins",
+            "text": "Univerzitet prirodnih nauka i tehnologija, Latvija"
+          },
+          {
+            "title": "Prof. dr Maksym Melnychuk",
+            "text": "Nacionalna akademija Poljoprivrednih nauka Ukrajine, Ukrajina"
+          },
+          {
+            "title": "Prof. dr Borys Sorochynskyi",
+            "text": "Ukrajinski institut za ispitivanje biljnih sorti, Kijev, Ukrajina"
+          },
+          {
+            "title": "Prof. dr Ion Viorel",
+            "text": "Univerzitet Poljoprivrednih nauka i veterinarske medicine, Bukurešt,  Rumunija"
+          },
+          {
+            "title": "Prof. dr Sabahudin Bajramović",
+            "text": "Poljoprivredno - prehrambeni fakultet, Univerzitet u Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Wathuge T.P.S.K. Senarath",
+            "text": "Departman za Botaniku, Univerzitet Sri Jayewardenepura, Colombo, Šrilanka"
+          },
+          {
+            "title": "Prof. dr Chuleemas Boonthai Iwai",
+            "text": "Poljoprivredni fakultet, Univerzitet Khon Kaen, Tajland"
+          },
+          {
+            "title": "Dr. Lorenz Probst",
+            "text": "Centar za razvojna istraživanja, Univerzitet za prirodne nauke i resurse, (BOKU), Austrija"
+          },
+          {
+            "title": "Prof. Dragana Šunjka",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "Prof. dr Miodrag Dimitrijević",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "PhD ing. Artur Rutkiewicz",
+            "text": "Departman za zaštitu šuma, Institut za nauke o šumama, Varšavski univerzitet prirodnih nauka - SGGW, Poljska"
+          },
+          {
+            "title": "Dr. Lalita  Siriwattananon",
+            "text": "Fakultet poljoprivrednih tehnologija, Rajamangala Tehnološki Univerzitet Thanyaburi, Tajland"
+          },
+          {
+            "title": "Prof. dr Ioannis Ν. Xynias",
+            "text": "Škola poljoprivredne i prehrambene tehnologije i ishrane, Zapadna Makedonija Univerzitet primjenjenih nauka, Grčka"
+          },
+          {
+            "title": "Prof. dr Mohammad Sadegh Allahyari",
+            "text": "Azad Islamski Univerzitet, Rasht Branch, Iran"
+          },
+          {
+            "title": "Prof. dr Maya Ignatova",
+            "text": "Direktor Instituta za stočarstvo - Kostinbrod, Bugarska"
+          },
+          {
+            "title": "Prof. dr Konstantin Korlyakov",
+            "text": "Poljoprivredni naučni institut u Permu, Rusija"
+          },
+          {
+            "title": "Dr. Hamada Abdelrahman",
+            "text": "Departman za zemljište, Poljoprivredni fakultet, Univerzitet u Kairu, Egipat"
+          },
+          {
+            "title": "Dr. Larysa Prysiazhniuk",
+            "text": "Ukrajinski institut za ispitivanje biljnih sorti, Kijev, Ukrajina"
+          },
+          {
+            "title": "Prof. dr Oksana Kliachenko",
+            "text": "Nacionalni univerzitet za prirodne i ekološke nauke, Ukrajina"
+          },
+          {
+            "title": "Dr. Abid Hussain",
+            "text": "Međunarodni Centar za Integrisani Planinski Razvoj Kathmandu, Nepal"
+          },
+          {
+            "title": "Dr. Amrita Ghatak",
+            "text": "Gujarat Institut za razvojna istrazivanja (GIDR), India"
+          },
+          {
+            "title": "Prof. dr Naser Sabaghnia",
+            "text": "Univerzitet u Maraghehu, Iran"
+          },
+          {
+            "title": "Dr. Karol Wajszczuk",
+            "text": "Univerzitet u Poznanu, Poljska"
+          },
+          {
+            "title": "Prof. dr Nidal Shaban",
+            "text": "Šumarski Univerzitet Sofija, Bugarska"
+          },
+          {
+            "title": "Prof. dr Mostafa K. Nassar",
+            "text": "Departman za stočarstvo, Poljoprivredni fakultet, Univerzitet u Kairu, Egipat"
+          },
+          {
+            "title": "Prof. dr Andrzej Kovalski",
+            "text": "Direktor Instituta za poljoprivrednu i prehrambenu ekonomiju, Varšava – Poljska"
+          },
+          {
+            "title": "Prof. dr Yalcin Kaya",
+            "text": "Direktor Genetičkog istraživačkog centra, Univerzitet u Trakiji, Turska"
+          },
+          {
+            "title": "Prof. dr Sanja Radonjić",
+            "text": "Biotehnički Fakultet, Univerzitet Crne Gore, Crna Gora"
+          },
+          {
+            "title": "Dr. Redouane Choukr-Allah",
+            "text": "Međunarodni centar za Biosaline poljoprivredu (ICBA), Ujedinjeni Arapski Emirati"
+          },
+          {
+            "title": "Prof. dr Anucha Wittayakorn-Puripunpinyoo",
+            "text": "Fakultet za poljoprivredu i zadrugarstvo,  Sukhothai Thammathirat otvoreni University, Nonthaburi, Tajland"
+          },
+          {
+            "title": "Prof. dr Monica Paula Marin",
+            "text": "Departman za stočarstvo, Univerzitet Poljoprivrednih nauka i veterinarske medicine, Bukurešt,  Rumunija"
+          },
+          {
+            "title": "Prof. dr Ionela Dobrin",
+            "text": "Departman za zaštitu bilja, Univerzitet Poljoprivrednih nauka i veterinarske medicine, Bukurešt,  Rumunija"
+          },
+          {
+            "title": "Prof. dr Mohammad Al-Mamun",
+            "text": "Departman za ishranu životinja, Poljoprivredni Univerzitet u Bangladešu, Bangladeš"
+          },
+          {
+            "title": "Prof. dr Inocencio Buot Jr.",
+            "text": "Institut bioloških nauka, fakultet umjetnosti i nauke, Univerzitet Los Banos, Filipini"
+          },
+          {
+            "title": "Prof. dr Nedeljka Nikolova",
+            "text": "Institut za stočarstvo, Univerzitet Ćirilo i Metodije iz Skoplja, Makedonija"
+          },
+          {
+            "title": "Prof. dr Ignacio J. Díaz-Maroto",
+            "text": "Visoka politehnička škola, Univerzitet Santiago de Compostela, Spanija"
+          },
+          {
+            "title": "Prof. dr Penka Moneva",
+            "text": "Institut za stočarstvo - Kostinbrod, Bugarska"
+          },
+          {
+            "title": "Prof. dr Mehdi Shafaghati",
+            "text": "Geografski fakultet, Tarbiat Moalem (kharazmi) Univerzitet, Iran"
+          },
+          {
+            "title": "Prof. dr Youssif Sassine",
+            "text": "Univerzitet u Libanu, Bejrut, Liban"
+          },
+          {
+            "title": "Prof. dr Cafer Topaloglu",
+            "text": "Fakultet za turizam, Mugla Sitki Kocman Univerzitet, Turska"
+          },
+          {
+            "title": "Prof. dr Seyed Hamidreza Sadeghi",
+            "text": "Fakultet za upravljanje prirodnim resursima, Tarbiat Modares Univerzitet, Iran"
+          },
+          {
+            "title": "Prof. Zain Ul Abdin",
+            "text": "Odsjek za entomologiju, Univerzitet poljoprivrede, Faisalabad, Pakistan"
+          },
+          {
+            "title": "Prof. dr Branislav Drašković",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Mahmood Arabkhedri",
+            "text": "Konzervacija zemljišta i institut za upravljanje vodama član WMSI menadzment odbora, Iran"
+          },
+          {
+            "title": "Prof. dr Sakine Oznipar",
+            "text": "Katedra za poljoprivrednu mehanizaciju, Poljoprivredni fakultet, Çanakale Onsekiz Mart Univerzitet, Canakale, Turska"
+          },
+          {
+            "title": "Prof. dr Ataollah Kavian",
+            "text": "Sari Univerzitet poljoprivrednih i prirodnih resursa član WMSI menadzment odbora, Iran"
+          },
+          {
+            "title": "Dr. Tugay Ayasan",
+            "text": "Istočno mediteranski poljoprivredni istraživački institute, Adana, Turska"
+          },
+          {
+            "title": "Prof. dr Mohsen Mohseni Saravi",
+            "text": "Univerzitet u Teheranu i član WMSI menadzment odbora, Iran"
+          },
+          {
+            "title": "Prof. dr Sherein Saeide Abdelgayed",
+            "text": "Veterinarski fakultet, Kairo Univerzitet, Kairo, Egipat"
+          },
+          {
+            "title": "Prof. dr Zohreh Mashak",
+            "text": "Islamski Univerzitet Azad, Karaj Branch, Iran"
+          },
+          {
+            "title": "Dr. Khalid Azim",
+            "text": "Nacionalni Institut za istraživanja u poljoprivredi, Maroko"
+          },
+          {
+            "title": "Dr. Mario Licata",
+            "text": "Departman za poljoprivredu, prehranu i šumarstvo, Univerzitet u Palermu, Italija"
+          },
+          {
+            "title": "Prof. Fatiha Addyoubah",
+            "text": "Univerzitet Moulay Ismail, Maroko"
+          },
+          {
+            "title": "Prof. dr Muhammad Ovais Omer",
+            "text": "Fakultet Bioloških nauka, Univerzitet za veterinu i stočarstvo, Lahore, Pakistan"
+          },
+          {
+            "title": "Dr. Edouard Musabanganji",
+            "text": "Viša ekonomska škola/CBE, Univerzitet u Ruandi, Ruanda"
+          },
+          {
+            "title": "Prof. dr Kubilay Baştaş",
+            "text": "Departman za zaštitu bilja, Poljoprivredni fakultet, Selcuk Univerzitet, Turska"
+          },
+          {
+            "title": "Dr. Branka Kresović",
+            "text": "Institut za kukuruz “Zemun Polje”, Republika Srbija"
+          },
+          {
+            "title": "Dr. Milan Stevanović",
+            "text": "Institut za kukuruz “Zemun Polje”, Republika Srbija"
+          },
+          {
+            "title": "Prof. Violeta Babić",
+            "text": "Šumarski fakultet, Univerzitet u Beogradu, Srbija"
+          },
+          {
+            "title": "Prof. Dr. Dragana Latković",
+            "text": "Institut za ratarstvo i povrtarstvo Novi Sad, Republika Srbija"
+          },
+          {
+            "title": "Dr. Ana Marjanović Jeromela",
+            "text": "Institut za ratarstvo i povrtarstvo Novi Sad, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Tatjana Krajišnik",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Nebojša Momirović",
+            "text": "Poljoprivredni fakultet, Univerzitet u Beogradu, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Osman Mujezinović",
+            "text": "Šumarski Fakultet, Univerzitet u Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Snežana Mladenović-Drinić",
+            "text": "Institut za kukuruz “Zemun Polje”, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Aleksandra Govedarica-Lučić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Desimir Knežević",
+            "text": "Univerzitet u Prištini, Poljoprivredni fakultet, Kosovska Mitrovica - Lešak, Kosovo i Metohija, Republika Srbija"
+          },
+          {
+            "title": "Prof. dr Dalibor Ballian",
+            "text": "Šumarski Fakultet, Univerzitet u Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Zoran Jovović",
+            "text": "Biotehnički Fakultet, Univerzitet Crne Gore, Crna Gora"
+          },
+          {
+            "title": "Prof. dr Danijel Jug",
+            "text": "Poljoprivredni fakultet, Univerzitet u Osijeku, Hrvatska"
+          },
+          {
+            "title": "Prof. dr Milan Marković",
+            "text": "Biotehnički fakultet, Univerzitet Crne Gore, Crna Gora"
+          },
+          {
+            "title": "Prof. Mirjana Jovović",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istocnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Dejana Stanić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istocnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. Goran Marinković",
+            "text": "Fakultet tehničkih nauka, Univerzitet u Novom Sadu, Srbija"
+          },
+          {
+            "title": "Dr. Dejan Stojanović",
+            "text": "Institut za nizijsko šumarstvo i životnu sredinu, Republika Srbija"
+          },
+          {
+            "title": "Dr. Dobrivoj Poštić",
+            "text": "Institut za zaštitu bilja i životnu sredinu, Beograd, Srbija"
+          },
+          {
+            "title": "Dr. Srdjan Stojnić",
+            "text": "Institut za nizijsko šumarstvo i životnu sredinu, Republika Srbija"
+          },
+          {
+            "title": "Dunja Demirović Bajrami",
+            "text": "Naučni saradnik, Geografski institut 'Jovan Cvijić', Srpska akademija nauka i umetnosti, Beograd, Srbija"
+          }
+        ]
+      },
+      {
+        "heading": "Organizacioni odbor",
+        "people": [
+          {
+            "header": "Predsjednik",
+            "title": "Prof. dr Vesna Milić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Marko Gutalj, Prorektor",
+            "text": "Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Jelena Krunić, Prorektor",
+            "text": "Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Maroun El Moujabber",
+            "text": "Mediteranski Agronomski Institut u Bariju, Italija"
+          },
+          {
+            "title": "Prof. dr Milić Curović",
+            "text": "Časopis \"Poljoprivreda i Šumarstvo\", Biotehnički Fakultet, Univerzitet Crne Gore, Crna Gora"
+          },
+          {
+            "title": "Dr Ana Marjanović Jeromela",
+            "text": "Institut za ratarstvo i povrtarstvo Novi Sad, Srbija"
+          },
+          {
+            "title": "Dr. Oksana Fotina",
+            "text": "International Relations Center, Državna poljoprivredna akademija, Rusija"
+          },
+          {
+            "title": "Prof. dr Fokion Papathanasiou",
+            "text": "Škola poljoprivrednih znanosti, Univerzitet Zapadne Makedonije, Grčka"
+          },
+          {
+            "title": "Dr. Tatiana Lysak",
+            "text": "International Relations Office, Državni Poljoprivredni Univerzitet iz Voronježa, Rusija"
+          },
+          {
+            "title": "Prof. dr Engr. Teodora Popova",
+            "text": "Institut za stočarstvo - Kostinbrod, Bugarska"
+          },
+          {
+            "title": "Dr Daniela Spina",
+            "text": "Departman za poljoprivredu, hranu i okoliš, Univerzitet u Kataniji, Italija"
+          },
+          {
+            "title": "Prof. dr Mehmet Musa Ozcan",
+            "text": "Poljoprivredni fakultet, Selcuk Univerzitet, Turska"
+          },
+          {
+            "title": "Prof. dr Arfan Yousaf",
+            "text": "Poljoprivredni Univerzitet Arid, Rawalpindi, Pakistan"
+          },
+          {
+            "title": "Prof. dr Nikola Pacinovski",
+            "text": "Institut za stocarstvo, Univerzitet „Sv. Kiril i Metodije” Skoplje, Republika Makedonija"
+          },
+          {
+            "title": "Dr. Abdulvahed Khaledi Darvishan",
+            "text": "Fakultet za upravljanje prirodnim resursima, Tarbiat Modares Univerzitet, Iran"
+          },
+          {
+            "title": "Dr. Hamada Abdelrahman",
+            "text": "Departman za zemljište, Poljoprivredni fakultet, Univerzitet u Kairu, Egipat"
+          },
+          {
+            "title": "Dr. Ecaterina Stefan",
+            "text": "Univerzitet Poljoprivrednih nauka i veterinarske medicine, Bukurešt, Rumunija"
+          },
+          {
+            "title": "Dr. Jeeranuch Sakkhamduang",
+            "text": "Međunarodna asocijacija za zaštittu životne sredine i ruralni razvoj, Japan"
+          },
+          {
+            "title": "Prof. Irfan Ozturk",
+            "text": "Trakijski institut za poljoprivredna istraživanja u Edirneu, Turska"
+          },
+          {
+            "title": "Dr. Raoudha Khanfir Ben Jenana",
+            "text": "Viši Institut za Agronomiju Chott Meriem, Sousse, Tunis"
+          },
+          {
+            "title": "Dr. Romaric Kiswendsida Nanema",
+            "text": "Univerzitet Joseph Ki-Zerbo, Burkina Faso"
+          },
+          {
+            "title": "MSc. Erasmo Velázquez Cigarroa",
+            "text": "Departman za ruralnu Sociologiju, Chapingo Autonomni Univerzitet, Meksiko"
+          },
+          {
+            "title": "Prof. Dragana Šunjka",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "MSc. Aleksandra Šušnjar",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "MSc. Dragana Bošković",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "Dr. Antonije Žunic",
+            "text": "Univerzitet u Novom Sadu, Poljoprivredni Fakultet, Novi Sad, Srbija"
+          },
+          {
+            "title": "Dr. Vedran Tomić",
+            "text": "Institut za primjenu nauke u poljoprivredi, Srbija"
+          },
+          {
+            "title": "MSc. Vojin Cvijanović",
+            "text": "Institut za primjenu nauke u poljoprivredi, Srbija"
+          },
+          {
+            "title": "MSc. Mladen Petrović",
+            "text": "Institut za ekonomiku poljoprivrede, Srbija"
+          },
+          {
+            "title": "Dr. Milan Stevanović",
+            "text": "Institut za kukuruz “Zemun Polje”, Republika Srbija"
+          },
+          {
+            "title": "Dr. Andrej Pilipovic",
+            "text": "Institut za nizijsko šumarstvo i zaštitu životne sredine, Srbija"
+          },
+          {
+            "title": "Dr. Sc. Morteza Behzadfar",
+            "text": "Tarbiat Modares Univerzitet, Tehran, Iran"
+          },
+          {
+            "title": "Dr. Larysa Prysiazhniuk",
+            "text": "Ukrajinski institut za ispitivanje biljnih sorti, Kijev, Ukrajina"
+          },
+          {
+            "title": "Doc. dr Sead Ivojević",
+            "text": "Šumarski Fakultet, Univerzitet u Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Nenad Marković",
+            "text": "Koordinator Evropske mreže preduzetništva, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Domagoj Group",
+            "text": "SEASN - Jugoistočna mreža savjetodavnih službi, Hrvatska"
+          },
+          {
+            "title": "Dr. Milan Ninković",
+            "text": "Naučni institut za veterinarstvo Srbije"
+          },
+          {
+            "title": "Prof. dr Željko Lakić",
+            "text": "Poljoprivredni institut Republike Srpske, Banja Luka, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Milan Jugović",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Dejana Stanić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Milena Stanković",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Prof. dr Stefan Stjepanović",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "MSc. Stefan Bojić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Tanja Jakisic",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Boban Miletić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Nedeljka Elez",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "MSc. Todor Đorem",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "MSc. Selena Kovačević",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Branka Govedarica",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina"
+          },
+          {
+            "title": "Dr. Igor Đurđić",
+            "text": "Poljoprivredni fakultet, Univerzitet u Istočnom Sarajevu, Bosna i Hercegovina, <strong>Generalni sekretar</strong>"
+          }
+        ]
+      }
+    ],
+    "speakers": {
+      "text1": "Imena uvodnih referata će biti naknadno objavljena!",
+      "username": "Ime i prezime",
+      "institution": "Instituticija",
+      "papersTitle": "Naziv rada",
+      "list": [
+        {
+          "imgUrl": "../../../../assets/images/speakers/speaker1.jpg",
+          "title": "Sasa Orlovic",
+          "paper": "Multimodal Digital Twin of Vegetation: Integration of Hyperspectral Analysis, LiDAR-Based 3D Sensing, and Vegetation Indices in Precision Agriculture and Forestry",
+          "institution": "Institute of Lowland Forestry and Environment, University of Novi Sad, Serbia"
+        },
+        {
+          "imgUrl": "../../../../assets/images/speakers/speaker2.jpg",
+          "title": "Dr. Hamid El Bilali",
+          "paper": "Promoting Neglected and Underutilized Crop Species for Sustainable and Resilient Agri-Food Systems",
+          "institution": "International Centre for Advanced Mediterranean Agronomic Studies – Mediterranean Agronomic Institute of Bari (CIHEAM Bari), Valenzano (Bari), Italy"
+        }
+      ]
+    },
+    "programme": [
+      {
+        "day": "6. oktobar 2026 (utorak)",
+        "events": [
+          {
+            "time": "08:00-19:00",
+            "action": "Registracija"
+          },
+          {
+            "time": "10:00-13:00",
+            "action": "Radionica istraživačkih vještina za mlade istraživače"
+          },
+          {
+            "time": "14:00-15:00",
+            "action": "Svečano otvaranje"
+          },
+          {
+            "time": "15:00-15:30",
+            "action": "Koktel dobrodošlice"
+          },
+          {
+            "time": "15:30-18:00",
+            "action": "Uvodni referati po pozivu (<a href='https://www.aparthotelvucko.com/' target='_blank'>Hotel Vučko****</a>)"
+          },
+          {
+            "time": "18:00-19:00",
+            "action": "Muzički koncert (folklor)"
+          },
+          {
+            "time": "19:00-21:00",
+            "action": "Večera u hotelu"
+          },
+          {
+            "time": "21:00",
+            "action": "Zabavno veče (muzika uživo)"
+          }
+        ]
+      },
+      {
+        "day": "7. oktobar 2026 (srijeda)",
+        "events": [
+          {
+            "time": "09:00-19:00",
+            "action": "Registracija"
+          },
+          {
+            "time": "09:00-13:00",
+            "action": "Rad po sekcijama"
+          },
+          {
+            "time": "13:00-14:00",
+            "action": "Vožnja žičarom"
+          },
+          {
+            "time": "14:00-15:00",
+            "action": "Ručak i poslovni sastanci"
+          },
+          {
+            "time": "15:30-19:00",
+            "action": "Rad po sekcijama"
+          },
+          {
+            "time": "20:00",
+            "action": "Svečana večera (uključena degustacija tipičnih i tradicionalnih proizvoda)"
+          }
+        ]
+      },
+      {
+        "day": "8. oktobar, 2026 (četvrtak)",
+        "events": [
+          {
+            "time": "08:30-10:00",
+            "action": "Rad po sekcijama"
+          },
+          {
+            "time": "10:00-19:30",
+            "action": "Ekskurzija (Stari grad Mostar i okolne turističke atrakcije)"
+          },
+          {
+            "time": "19:30-21:00",
+            "action": "Večera u hotelu"
+          },
+          {
+            "time": "21:00",
+            "action": "Zabavno veče (muzika uživo)"
+          }
+        ]
+      },
+      {
+        "day": "9. oktobar, 2026 (petak)",
+        "events": [
+          {
+            "time": "09:00-10:00",
+            "action": "Završna diskusija i usvajanje zaključaka"
+          },
+          {
+            "time": "10:30-14:30",
+            "action": "Ekskurzija poslije konferencije (Sarajevo – Stari grad)"
+          }
+        ]
+      }
+    ]
+  },
+  "importantInfo": {
+    "registration": {
+      "name": "Ime",
+      "lastname": "Prezime",
+      "gender": "Pol",
+      "genderAnswers": ["Muško", "Žensko"],
+      "email": "Email",
+      "jobPosition": "Pozicija na poslu",
+      "institution": "Institucija",
+      "country": "Država",
+      "countryCode": "Pozivni broj",
+      "address": "Adresa",
+      "phoneNumber": "Broj telefona",
+      "typeOfAttendance": "Vrsta prisustva",
+      "typeOfAttendanceAnswers": ["Uživo", "Online"],
+      "presentationType": "Tip prezentacije",
+      "presentationTypeAnswers": ["Poster", "Usmeno", "Posmatrač"],
+      "section": "Sekcija",
+      "sectionAnswers": [
+        "Biljna Proizvodnja",
+        "Zaštita bilja i bezbjednost hrane",
+        "Organska poljoprivreda i agroekologija",
+        "Zaštita životne sredine i upravljanje prirodnim resursima",
+        "Stočarstvo",
+        "Ruralni razvoj i agroekonomija",
+        "Šumarstvo i agrošumarstvo"
+      ],
+      "questionOne": "Da li cete ici na ekskurziju za vrijeme Simpozijuma?",
+      "questionOneAnswers": ["Da", "Ne"],
+      "questionTwo": "Da li cete ici na ekskurziju poslije Simpozijuma?",
+      "questionTwoAnswers": ["Da", "Ne"],
+      "reminder": "Abstrakte treba dostaviti samo u *.doc ili *.docx formatu. Radove treba poslati u elektronskom obliku na sljedecu e-mail adresu: <a href='javascript:void(0)'>agrosym2026@gmail.com</a> najkasnije do 30. jula 2026. godine.",
+      "browse": "Izaberi Abstrakt",
+      "submit": "Pošalji"
+    },
+    "accomodation": {
+      "text1": "Za učesnike AGROSYM 2026, organizatori su obezbjedili specijalne cijene smještaja (osoba/dnevno). Cijena sobe/apartmana uključuje sve obroke (pun pansion) na bazi švedskog stola – doručak, ručak i večeru.",
+      "tax": "Taksa i osiguranje (2,5 KM ili 1,3 &euro; po osobi/noć) nisu uključeni u cijenu smještaja.<br>Radi velikog broja učesnika/gostiju koji se očekuju, poželjno je izvršiti rezervaciju na vrijeme.",
+      "phone": "Telefon",
+      "hotels": [
+        {
+          "name": "Hotel Vučko - Novi dio",
+          "url": "https://www.aparthotelvucko.com/",
+          "stars": 4,
+          "far": "Mjesto održavanja simpozijuma",
+          "items": [
+            {
+              "room": "Jednokrevetna soba",
+              "price": "164 KM / 82 &euro;"
+            },
+            {
+              "room": "Dvokrevetna soba/apartman",
+              "price": "144 KM / 72 &euro;"
+            },
+            {
+              "room": "Trokrevetna soba/apartman",
+              "price": "134 KM / 67 &euro;"
+            },
+            {
+              "room": "Četverokrevetna soba/apartman",
+              "price": "134 KM / 67 &euro;"
+            }
+          ],
+          "email": "rezervacije@aparthotelvucko.com",
+          "phone": "+387 57 206 395",
+          "img": "Vucko_1"
+        },
+        {
+          "name": "Hotel Vučko - Stari dio",
+          "url": "https://www.aparthotelvucko.com/",
+          "stars": 4,
+          "far": "Mjesto održavanja simpozijuma",
+          "items": [
+            {
+              "room": "Jednokrevetna soba",
+              "price": "138 KM / 69 &euro;"
+            },
+            {
+              "room": "Dvokrevetna soba/apartman",
+              "price": "122 KM / 61 &euro;"
+            },
+            {
+              "room": "Trokrevetna soba/apartman",
+              "price": "118 KM / 59 &euro;"
+            },
+            {
+              "room": "Četverokrevetna soba/apartman",
+              "price": "118 KM / 59 &euro;"
+            }
+          ],
+          "email": "rezervacije@aparthotelvucko.com",
+          "phone": "+387 57 206 395",
+          "img": "Vucko_1"
+        }
+      ]
+    },
+    "instructions": [
+      {
+        "title": "Uputstvo za pisanje sažetaka",
+        "pdf": "Uputstvo_za_pisanje_sazetaka_AGROSYM_2026.pdf"
+      },
+      {
+        "title": "Primjer abstrakta",
+        "pdf": "Abstract_example.pdf"
+      },
+      {
+        "title": "Uputstvo za pisanje radova",
+        "pdf": "Uputstvo_za_pisanje_radova_AGROSYM_2026.pdf"
+      },
+      {
+        "title": "Primjer rada",
+        "pdf": "ITALY_Hamid_El_Bilali_06_POSTER_2.pdf"
+      },
+      {
+        "title": "Upustvo za pripremu usmene prezentacije i postera",
+        "pdf": "Upustvo_za_pripremu_usmene_prezentacije_i_postera_AGROSYM_2026.pdf"
+      }
+    ],
+    "download": "Preuzmi",
+    "papers": [
+      {
+        "title": "Engleski",
+        "pdf": "Last_Announcement_2026_ENG.pdf",
+        "icon": "eng"
+      },
+      {
+        "title": "Srpski",
+        "pdf": "Poslednje_Obavjestenje_2026_SRB.pdf",
+        "icon": "srb"
+      },
+      {
+        "title": "Ruski",
+        "pdf": "Last_Announcement_2026_RUS.pdf",
+        "icon": "rus"
+      },
+      {
+        "title": "Turski",
+        "pdf": "Last_Announcement_2026_TUR.pdf",
+        "icon": "turk"
+      },
+      {
+        "title": "Kineski",
+        "pdf": "Last_Announcement_2026_CHN.pdf",
+        "icon": "china"
+      },
+      {
+        "title": "Njemački",
+        "pdf": "Last_Announcement_2026_DE.pdf",
+        "icon": "germ"
+      },
+      {
+        "title": "Poljski",
+        "pdf": "Last_Announcement_2026_POL.pdf",
+        "icon": "pol"
+      },
+      {
+        "title": "Litvanski",
+        "pdf": "Last_Announcement_2026_LT.pdf",
+        "icon": "lith"
+      },
+      {
+        "title": "Francuski",
+        "pdf": "Last_Announcement_2026_FR.pdf",
+        "icon": "fr"
+      },
+      {
+        "title": "Italijanski",
+        "pdf": "Last_Announcement_2026_ITA.pdf",
+        "icon": "it"
+      },
+      {
+        "title": "Rumuski",
+        "pdf": "Last_Announcement_2026_RO.pdf",
+        "icon": "rom"
+      },
+      {
+        "title": "Bugarski",
+        "pdf": "Last_Announcement_2026_BUG.pdf",
+        "icon": "bu"
+      },
+      {
+        "title": "Španski",
+        "pdf": "Last_Announcement_2026_SPA.pdf",
+        "icon": "spain"
+      }
+    ],
+    "dates": [
+      {
+        "title": "Registracija i slanje abstrakata / kompletnih radova",
+        "date": "30. Juli 2026"
+      },
+      {
+        "title": "Obavještenje o prihvatanju abstrakata / kompletnih radova",
+        "date": "10. Avgust 2026"
+      },
+      {
+        "title": "Detaljan program rada",
+        "date": "28. Septembar 2026"
+      },
+      {
+        "title": "AGROSYM 2026",
+        "date": "6-9. Oktobar 2026"
+      }
+    ],
+    "registrationFee": {
+      "firstTable": {
+        "thead": ["Kotizacija", "prije 30. Juna 2026", "poslije 30. Juna 2026"],
+        "body": [
+          {
+            "row": ["Regularno", "300 KM / 150 &euro;", "320 KM / 160 &euro;"]
+          },
+          {
+            "row": ["Student*", "200 KM / 100 &euro;", "220 KM / 110 &euro;"]
+          },
+          {
+            "row": ["Pratilac**", "200 KM / 100 &euro;", "220 KM / 110 &euro;"]
+          },
+          {
+            "row": [
+              "Online učesnik***",
+              "160 KM / 80 &euro;",
+              "180 KM / 90 &euro;"
+            ]
+          }
+        ],
+        "footer": {
+          "text1": "*Studenti moraju priložiti fotokopiju važećeg indeksa ili sličnih dokumenata putem e-maila.",
+          "text2": "**Kompletan materijal za Simpozijum nije uključen.",
+          "text3": "***Materijali sa konferencije i sertifikat biće dostavljeni putem pošte."
+        }
+      },
+      "text": "<strong>Svaki učesnik Simpozijuma plaća kotizaciju.</strong> Isti autor može poslati više radova i uplatiti jednu kotizaciju samo u slučaju da je taj autor prvi autor svih poslanih radova.<br>Instrukcija za plaćanje u nastavku teksta na ovoj stranici.",
+      "alert": "Ekskurzija poslije Simpozijuma (Sarajevo Stari grad) nije uključena u cijenu kotizacije. Cijena po osobi je 30 &euro;.",
+      "list": {
+        "title": "Kotizacija uključuje",
+        "items": [
+          "&#10003; Slobodan pristup svim sekcijama",
+          "&#10003; Kompletan materijal za Simpozijum",
+          "&#10003; Osvježenje tokom trajanja Simpozijuma",
+          "&#10003; Vožnju žičarom",
+          "&#10003; Koncert folklora",
+          "&#10003; Svečana večera",
+          "&#10003; Sajam tipičnih i tradicionalnih proizvoda",
+          "&#10003; Ekskurzija (uključen ručak)",
+          "&#10003; Prevoz aerodrom Sarajevo - hotel - aerodrom"
+        ]
+      },
+      "heading": "Instrukcija za plaćanje kotizacije (domaća valuta u KM)",
+      "secondTable": {
+        "firstRow": "RPN - VLASTITIH PRIHODA UNIVERZITETA ISTOČNO SARAJEVO",
+        "body": [
+          {
+            "row": ["NOVA BANKA A.D. BANJA LUKA", "555-090-000-554-59-48"]
+          },
+          {
+            "row": ["Budžetska organizacija broj", "1251010"]
+          },
+          {
+            "row": ["Vrsta prihoda", "722532"]
+          },
+          {
+            "row": ["Šifra opštine", "088"]
+          }
+        ]
+      },
+      "alert2": "Skeniranu potvrdu o uplati kotizacije poslati na zvaničnu e-mail adresu Simpozijuma: <a href='mailto:agrosym2026@gmail.com'>agrosym2026@gmail.com</a>"
+    }
+  },
+  "sidebar": {
+    "practicalInfo": [
+      {
+        "title": "O Bosni i Herzegovini",
+        "text": "Bosna i Hercegovina (BiH) je zemlja u obliku srca koja leži u srcu jugoistočne Evrope. Ovdje se istočne i zapadne civilizacije susreću, ponekad sukobljavaju, ali češće pomažu i obogaćuju jedna drugu kroz dugu i fascinantnu istoriju.<br>Bosna i Hercegovina je dugačko ime za zemlju koja se prostire samo na 50.000 km<sup>2</sup>. Sjeverni i centralni dio zemlje zove se Bosna, a ime vjerojatno potiče od stare indo-evropske riječi 'bosana' što znači voda a koje Bosni ne nedostaje. Južni region oko drevnoga Huma, kojim je vladao Herceg Stjepan Kosača, kasnije je nazvan Hercegovina kada su to područje zauzeli Otomanski osvajači.<br>Možda ono što je posjetiteljima danas važnije da znaju je, da je Bosna i Hercegovina zapanjujuće lijepa zemlja sa nepreglednim nizom prirodnih pejzaža, kultura, tradicija i izrazito ljudi. I po onome starom klišeu 'ljudi čine mjesto'- Bosna i Hercegovina može biti ponosna na svoju gostoljubivost, te postupanje prema gostu kao da je član porodice. A znamo da se porodica nosi u srcu."
+      },
+      {
+        "title": "Olimpijska ljepotica Jahorina",
+        "text": "Jahorina - najlepša je planina Bosne i Hercegovine i šire, bar tako kažu obzirom da je konkurencija zaista prevelika. Ipak, Jahorina&nbsp; je „priča za sebe“ i zaista prva, bar kada je planinski turizam u pitanju. Smeštajni kapaciteti, ski staze i ukupna izgrađena infrastruktura svrstavaju je u red najpopularnijih turističkih destinacija u ovom delu Balkana. <br>Sinonim „Olimpijska planina“ ili „Olimpijska lepotica“ Jahorina je stekla jer su se velikim delom baš na njoj (olimpijska borilišta na Jahorini) održale čuvene četrnaesete zimske Olimpijske igre u Sarajevu (1984. god.) Zvanično su to do tada bile najbolje organizovane zimske olimpijske igre (MOK), a nezvanično su to i dan danas što je, kažu u Sarajevskim vlastima, dalo ideju i inicijativu da se Sarajevo (sa Jahorinom, naravno) jednog dana ponovo pojavi kao domaćin ZOI. Do tada, morate da se vinete put Jahorine da vidite i osetite tu lepotu, jedinstven i neponovljiv zmski ugođaj...<br>Na Jahorini možete da skijate, klizate, uživate u ekstremnim sportovima kao što je vožnja board-om, možete da obilazite slikoviti krajolik na motornim sankama... ili da se, jednostavno, odmarate.<br>Interesantna je i priča o poreklu imena Jahorine koje u originalu glasi „Javorina“, po stablu planinskog ili grčkog Javora (lat. acer heldreichii) karakterističnom za ovu planinu. Ime „Jahorina“ potiče iz doba turske okupacije zahvaljujući glasovnoj promeni „V“ u „H“ karakterističnoj za turski jezik.<br>Inače, ogromna stabla grčkog javora su prirodna atrakcija i zaštitni simbol Jahorine. Ujedno, Jahorina je najsevernije stanište ove vrste drveta.<br>Prepoznatljiv motiv sa Jahorine su guste šume i bistri planinski izvori i potoci prebogati ribom. Stoga, Jahorina je popularna i privlačna i za ribolov kao i za izletnike i ekskurziste tokom čitave godine, ne samo zimi. Jahorina je, između ostalog, bogata i kupinom, malinom, borovnicom, brusnicom, jagodom i nanom kao i biljkama: zovom, maslačkom i kantarionom."
+      },
+      {
+        "title": "MJESTO ODRŽAVANJA AGROSYM 2026",
+        "text": "Mjesto održavanja Simpozijuma je <a href='https://www.aparthotelvucko.com/'>hotel Vučko</a> na planini Jahorini, u blizini Sarajeva."
+      },
+      {
+        "title": "PREVOZ AERODROM – HOTEL VUČKO",
+        "text": "Učesnici AGROSYMA 2026 se savjetuju da planiraju dolazak 5. oktobra 2026. godine, jedan dan prije početka Simpozijuma. Organizatori će, prema vremenu dolaska učesnika, obezbjediti transfer sa aerodroma do hotela na Jahorini. Učesnik će lako prepoznati osoblje AGROSYMA na aerodromu po izlasku iz zone za putnike po natpisu AGROSYM 2026. &nbsp;<br>U slučaju da organizatori ne budu obavješteni o vremenu dolaska učesnika, učesnik može uzeti Taxi sa aerodroma do Jahorine (oko 30 &euro; za vožnju)."
+      },
+      {
+        "title": "Vrijeme",
+        "text": "Oktobar sa dosta sunčanih dana je dobar mjesec za posjetu ukoliko želite da izbjegnete gužvu a da pritom uživate u paleti narančastih, žutih i crvenih tonova koji u potpunosti oboje naše šume. Temperatura može varirati od 5-20°C."
+      },
+      {
+        "title": "Visa",
+        "text": "Procedures at both the borders and the airport are standardized and not complicated. Valid passport is required. EU, American and Canadian citizens do not require a visa to enter the country. Most other nations do need a visa, and getting one is possible through the Bosnian embassies in your respective countries or at the nearest Bosnian embassy, Consular, or Diplomatic Mission in the neighbouring countries.<br>The list of countries whose nationals need a visa to enter Bosnia and Herzegovina (BiH) can be found at the web pages of the Ministry of Foreign Affairs of BiH.<br>Please note that persons with valid multiple entry Schengen visa or a visa issued by the EU member state or the proper residence permit in the Schengen Area or the European Union member states can enter and stay in Bosnia 7 days. <br>Decision on visas 18.12.2014: <a href='http://www.mvp.gov.ba/konzularne_informacije/sta_konzul_moze_uciniti_za_vas/DECISION%20ON%20VISAS%20%20-%2018.12.2014.pdf'>here</a><br>"
+      },
+      {
+        "title": "Lokalna valuta",
+        "text": "Lokalna valuta je Bosanska Konvertibilna Marka (KM) (1.95KM=1€). <br>ATM aparat je dostupan u hotelu Termag – mjestu održavanja Simpozijuma. <br>Kreditne kartice su uopšteno dobro prihvaćene u BiH ali se preporučuje imati uz sebe i gotovinski novac."
+      },
+      {
+        "title": "Hrana",
+        "text": "Ma iz kog ugla pogledali ljudi u Bosni i Hercegovini uzimaju hranu i piće veoma ozbiljno. Tradicionalna hrana uglavnom se priprema sa mesom, dok su obroci veoma bogati i obilni.<br>Meso je veoma dobro i ukusno pripremljeno i često organskog porijekla. U urbanim centrima je širok izbor restorana u kojima se služi italijanska, mediteranska, bečka i tradicionalna kuhinja."
+      },
+      {
+        "title": "Voda",
+        "text": "Pa gotovo svako mjesto ima jednu ili više javnih česmi a voda je redovno izvanrednog kvaliteta. Također duž puteva se mogu pronaći česme, koje su nekada davno napravljene za putnike namjernike, dok ćete pored većine planinskih staza pronaći izvore i bistre potoke. Ukratko, u Bosni i Hercegovini nećete imati problema sa pitkom vodom, bez obzira da li je ona iz česme ili sa izvora i vjerovatno je boljeg kvaliteta nego ona koju inače pijete kod kuće."
+      },
+      {
+        "title": "Tradicija - kafa i čaj",
+        "text": "Poslovica kaže: 'kada si u Rimu čini što i Rimljani čine'. U Bosni i Hercegovini svi piju kafu. Ona je srž društvenog života. Danas, kafa je široko rasprostranjena i svugdje dostupna. Tradicionalna kafa je 'bosanska kafa'. Zapravo nalikuje na onu što je ostatak svijeta zove turskom kafom, a servira se sa kockom šećera čudnog oblika. Također se mogu naći esspresso i kafa sa mlijekom i to u svim lokalima širom Bosne i Hercegovine. <br>Ovdje također postoji tradicija pijenja čaja. U svome čaju ćete najviše uživati ako pijete istu vrstu čaja koju piju domaćini. Crni čaj sa mlijekom ovdje nije uobičajeno piti, mada ćete ga dobiti ukoliko naglasite da želite mlijeko uz njega. Biljnog čaja ovdje ima raznih vrsta i obično imaju veoma lijepu aromu, a često su organskog porijekla i dolaze direktno iz prirode, šuma i livada."
+      },
+      {
+        "title": "Bezbjednost",
+        "text": "Ideš u Bosnu i Hercegovinu?! Jesi siguran? Zašto to radiš? Da li je tamo sigurno? Zar tamo nema mina? Ne možete doći u Bosnu i Hercegovinu a da niste imali ovakav razgovor. Ako izuzmemo pitanje mina Bosna i Hercegovina je jedna od najsigurnijih zemalja Evrope. Oružanog kriminala gotovo da i nema, šetnja ulicama bilo kojeg bosanskohercegovačkog grada u bilo koje doba dana ili noći relativno je sigurna."
+      }
+    ],
+    "fair": {
+      "heading": "“Domaći proizvodi i zanati - Jahorina 2026“ Jahorina, 6-7. oktobar 2026",
+      "text": "Poštovani posjetioci,<br><br>Živimo u zemlji koja iako mala puna je raznolikosti i za naše goste koji dolaze iz raznih krajeva svijeta interesantna. Zemlja u kojoj se prepliću planinska i mediteranska klima; ravnice i planine; goleti i šume; mistični orjent i progresivni zapad. Živimo u zemlji koja može da pokaže svoje prirodne ljepote, bogato kulturno i istorijsko naslijeđe. Sve to nije dovoljno da nema naše ljubaznosti, srdačnosti i gostoprimstva. Sve su to razlozi zašto svake godine početkom oktobra na Jahorini, na našem međunarodnom poljoprivrednom simpozijumu „AGROSYM“, u velikom broju okupimo goste sa svih kontinenata svijeta. Učesnici naučnog skupa ne dolaze samo radi razmjene znanja u struci. Znaju da ćemo ih upoznati sa našom kulturom i tradicijom i da ćemo im omogućiti da sa sobom ponesu djelić naše zemlje. A imamo šta da ponudimo, za svakog se može naći neka sitnica koju će ponijeti sa Jahorine. Iz godine u godinu, trudimo se da broj izlagača bude što veći, da budu zastupljena sva mjesta iz Bosne i Hercegovine i da ponuda bude raznolika. Želimo da se na jednom mjestu nađu proizvođači organske hrane, tradicionalnih proizvoda, vinari, pčelari, mljekari, travari, samouki umjetnici, a posebnu pažnju posvećujemo kućnoj radinosti. Nadamo se da će ovaj sajam rasti kao i naš skup jer jer je neophodno da ono što naši vrijedni domaćini i još vrednije domaćice rade i šta proizvode pokažemo široj javnosti. Da naše goste iz više od 80 zemalja svijeta uvjerimo u kreativnost našeg čovjeka, u njegovu spremnost da prihvati i poštuje drugo i drugačije, ali i da ponudi nešto svoje. Nadamo se da ćete naći nešto interesantno na sajmu i da ćemo se družiti na Jahorini u periodu od 6. do 7. oktobra 2026.<br><br>S poštovanjem,<br><br>Organizatori sajma",
+      "urlText": "Catalogue of exhibitors 2017"
+    },
+    "sponsorship": {
+      "text": "Dragi potencijalni sponzori,<br>Pozivamo Vas da budete partner AGROSYM-a 2026.",
+      "items": [
+        {
+          "heading": "ZLATNI NIVO (6.000 KM ili 3.000 &euro;)",
+          "children": [
+            "Predstavljanje Sponzora na web stranici Simpozijuma",
+            "Predstavljanje Sponzora tokom ceremonije otvaranja i plenarnih izlaganja",
+            "Prepoznavanje Sponzora tokom ceremonije dodjele nagrada za najbolju usmenu i poster prezentaciju",
+            "Jedna cijela stranica reklame u Zborniku radova Simpozijuma",
+            "Jedna cijela stranica reklame u Zborniku apstrakata Simpozijuma",
+            "Jedna cijela stranica reklame u programu rada Simpozijuma",
+            "Predstavljanje Sponzora u Zborniku radova Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora u Zborniku abstrakata Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora na programu rada Simpozijuma (Ime i/ili Logo)",
+            "Promotivni štand u prostoru gdje se održava Simpozijum",
+            "Promotivna brošura u svim materijalima Simpozijuma",
+            "Logistička podrška u organizaciji pratećih događaja (usmena izlaganja, okrugli sto, obuka, radionica, itd.)",
+            "Ostale promotivne/reklamne mogućnosti u dogovoru sa organizatorima"
+          ]
+        },
+        {
+          "heading": "SREBRENI NIVO (4.000 KM ili 2.000 &euro;)",
+          "children": [
+            "Predstavljanje Sponzora na web stranici Simpozijuma",
+            "Jedna cijela stranica reklame u Zborniku radova Simpozijuma",
+            "Jedna cijela stranica reklame u Zborniku apstrakata Simpozijuma",
+            "Jedna cijela stranica reklame u programu rada Simpozijuma",
+            "Predstavljanje Sponzora u Zborniku radova Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora u Zborniku abstrakata Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora na programu Simpozijuma (Ime i/ili Logo)",
+            "Promotivni štand u prostoru gdje se održava Simpozijum",
+            "Promotivna brošura u svim materijalima Simpozijuma",
+            "Usmeno izlaganje (10-15 minuta)"
+          ]
+        },
+        {
+          "heading": "BRONZANI NIVO (2.000 KM ili 1.000 &euro;)",
+          "children": [
+            "Predstavljanje Sponzora u Zborniku radova Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora u Zborniku abstrakata Simpozijuma (Ime i/ili Logo)",
+            "Predstavljanje Sponzora na programu Simpozijuma (Ime i/ili Logo)",
+            "Jedna cijela stranica reklame u Zborniku radova Simpozijuma",
+            "Jedna cijela stranica reklame u Zborniku abstrakata Simpozijuma",
+            "Promotivni štand u prostoru gdje se održava Simpozijum",
+            "Promotivna brošura u svim materijalima Simpozijuma"
+          ]
+        },
+        {
+          "heading": "DRUGE INDIVIDUALNE OPCIJE",
+          "children": [
+            "Cijela stranica reklame u programu Simpozijuma (e-program i štampani primjerak programa), 800 KM ili 400 &euro;",
+            "Usmeno izlaganje (10-15 minuta), 800 KM ili 400 &euro;",
+            "Predstavljanje Sponzora na web stranici Simpozijuma, 600 KM ili 300 &euro; (do decembra 2026. godine)",
+            "Promotivni štand u prostoru gdje se održava Simpozijum, 400 KM ili 200 &euro;",
+            "Promotivna brošura u svim paketima Simpozijuma, 400 KM ili 200 &euro;",
+            "Reklama u Zborniku apstrakata, 300 KM ili 150 &euro; za cijelu stranicu, 200 KM ili 100 &euro; za pola stranice",
+            "Reklama u Zborniku radova, 300 KM ili 150 &euro; za cijelu stranicu, 200 KM ili 100 &euro; za pola stranice",
+            "Predstavljanje Sponzora na programu Simpozijuma (Ime i/ili Logo), 200 KM ili 100 &euro;",
+            "Predstavljanje Sponzora u Zborniku radova Simpozijuma (Ime i/ili Logo), 150 KM ili 75 &euro;",
+            "Predstavljanje Sponzora u Zborniku abstrakata Simpozijuma (Ime i/ili Logo), 150 KM ili 75 &euro;",
+            "Ostale promotivne/reklamne mogućnosti u dogovoru sa organizatorima (logistička podrška u organizaciji pratećih događaja - okrugli sto, obuka radionica itd.)"
+          ]
+        }
+      ],
+      "alert": "Pismo interesa treba poslati organizatorima Simpozijuma najkasnije do 10. septembra 2026. godine.",
+      "terms": {
+        "heading": "Da biste bili sponzor Simpozijuma AGROSYM 2026, molimo vas da uplatu izvršite na broj računa:",
+        "items": [
+          {
+            "title": "Broj racuna",
+            "text": "562-099-80950599-31"
+          },
+          {
+            "title": "Organizacioni kod",
+            "text": "1251010; Vrsta prihoda: 731219;"
+          },
+          {
+            "title": "Šifra opštine",
+            "text": "NLB Razvojna banka a.d.Banja Luka"
+          }
+        ],
+        "text": "Skeniranu kopiju uplatnice potrebno poslati na službenu email adresu Simpozijuma - <a href='mailto:agrosym2026@gmail.com'>agrosym2026@gmail.com</a><br>Sve dodatne informacije mogu se dobiti putem <a href='/contact'>kontakt</a> stranice."
+      }
+    },
+    "excursion": {
+      "text1": "Simpozijum će organizovati cjelodnevni obilazak Višegrada i raznih krajeva u okolini Višegrada. Ekskurzija je planirana u petak, 9. oktobra 2026. i uklјučena je u cijenu kotizacije.<br>Uključeno: profesionalni turistički vodiči; ručak; osvježenje; i tipični Bosanski slatkiš.",
+      "destinations": [
+        {
+          "title": "Andrictown",
+          "imgURL": "andrictown.jpg"
+        },
+        {
+          "title": "Krstarenje rijekom Drinom",
+          "imgURL": "cruise2.jpeg"
+        },
+        {
+          "title": "Stari most na Drini",
+          "imgURL": "bridge.jpg"
+        }
+      ],
+      "mainExcursion": "EKSKURZIJA POSLIJE SIMPOZIJUMA SA VODIČEM",
+      "price": "(cijena 30 &euro; po osobi)",
+      "info": "Simpozijum će organizovati poludnevnu ekskurziju do Sarajeva sa obilaskom najvećih turističkih atrakcija. Ekskurzija je planirana u nedelju, 5. oktobra i cijena je 30 &euro;.",
+      "contains": "Stari grad Sarajevo; Vrelo Bosne; profesionalni turistički vodiči; osvježenje; i tipični Bosanski slatkiš za užinu.",
+      "imgURL": "sarajevo.jpg",
+      "heading": "Sarajevo",
+      "text": "Sarajevo je takav grad da se u njemu i stranci osjećaju kao da su kod kuće. Samo nekoliko mjesta na kugli zemaljskoj se može pohvaliti sa katoličkom i pravoslavnom crkvom i džamijom i sinagogom koje su udaljene tek jednu laganu šetnju jedna od druge. Ako postoji grad u Evropi koji bez imalo muke spaja istok i zapad onda je to Sarajevo. Ovdje su Bizantinsko i Otomansko carstvo istoka te Rimsko, Venecijansko i Austrougarsko sa zapada, ostavili neizbrisive tragove na kulturu, tradiciju i religiju. Šetnja Sarajevom predstavlja ustvari šetnju kroz njegovu historiju. Od orijentalne otomanske četvrti gdje su smještene brojne slastičarnice, kafanice i radnje sa rukotvorinama, pa do administrativnog i kulturnog centra nastalog u vrijeme Austrougarskog perioda, Sarajevo je zadržalo najbolje od oba svijeta. U Sarajevu ljudi imaju vremena i za porodicu i prijatelje. Ovdje se kaže da se bogatstvo čovjeka ne mjeri po onome šta ima, nego koliko prijatelja ima - ovdje ljudi troše svoje vrijeme na prijateljstvo. Baščaršija je stara sarajevska čaršija, te istorijsko i kulturno središte grada. Baščaršija je izgrađena u 15. vijeku. Riječ Baščaršija potječe od riječi 'baš', koja na turskom znači 'glavna', tako da Baščaršija znači 'glavna čaršija'. Zbog velikog požara u 19. vijeku današnja Baščaršija je dvostruko manja nego što je nekad bila. Danas je Baščaršija glavna turistička atrakcija grada Sarajeva."
+    },
+    "poster": {
+      "items": [
+        {
+          "heading": "Biljna proizvodnja",
+          "index": "plantProduction"
+        },
+        {
+          "heading": "Zaštita bilja i bezbjednost hrane",
+          "index": "plantProtection"
+        },
+        {
+          "heading": "Organska poljoprivreda i agroekologija",
+          "index": "organic"
+        },
+        {
+          "heading": "Zaštita životne sredine i upravljanje prirodnim resursima",
+          "index": "protection"
+        },
+        {
+          "heading": "Stočarstvo",
+          "index": "animalHusbandry"
+        },
+        {
+          "heading": "Ruralni razvoj i agroekonomija",
+          "index": "ruralDev"
+        },
+        {
+          "heading": "Šumarstvo i agro-šumarstvo",
+          "index": "forestry"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "text": "Za sve dodatne informacije možete kontaktirati",
+    "contacts": [
+      {
+        "name": "Dr. IGOR DJURDJIC",
+        "position": "Generalni sekretar simpozijuma",
+        "items": [
+          {
+            "name": "Email",
+            "value": "agrosym2026@gmail.com",
+            "icon": "fa-envelope"
+          },
+          {
+            "name": "Mobile",
+            "value": "+387 65 987 097 (dostupan na Viber i WhatsApp)",
+            "icon": "fa-phone"
+          },
+          {
+            "name": "Phone",
+            "value": "+387 57 490 401",
+            "icon": "fa-phone"
+          },
+          {
+            "name": "Fax",
+            "value": "+387 57 342 701",
+            "icon": "fa-fax"
+          },
+          {
+            "name": "Address",
+            "value": "Poljoprivredni Fakultet, Univerzitet u Istočnom Sarajevu,<br>Vuka Karadžića 30, 71123 Istočno Sarajevo,<br>Republika Srpska, Bosna i Hercegovina",
+            "icon": "fa-home"
+          }
+        ]
+      }
+    ]
+  },
+  "archive": [
+    {
+      "heading": "Zbornik radova 'Agrosym 2010'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2010/"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2011'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2011/"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2012'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2012/"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2013'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2013/"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2014'",
+      "url": "http://www2.agrosym.rs.ba/agrosym/agrosym_2014/"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2015'",
+      "url": "BOOK_OF_PROCEEDINGS_2015"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2016'",
+      "url": "BOOK_OF_PROCEEDINGS_2016_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2017'",
+      "url": "BOOK_OF_PROCEEDINGS_2017_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2018'",
+      "url": "BOOK_OF_PROCEEDINGS_2018_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2019'",
+      "url": "BOOK_OF_PROCEEDINGS_2019_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2020'",
+      "url": "BOOK_OF_PROCEEDINGS_2020_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2021'",
+      "url": "BOOK_OF_PROCEEDINGS_2021_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2022'",
+      "url": "BOOK_OF_PROCEEDINGS_2022"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2023'",
+      "url": "BOOK_OF_PROCEEDINGS_2023_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2024'",
+      "url": "BOOK_OF_PROCEEDINGS_2024_FINAL"
+    },
+    {
+      "heading": "Zbornik radova 'Agrosym 2025'",
+      "url": "BOOK_OF_PROCEEDINGS_2025_FINAL"
+    }
+  ]
+}

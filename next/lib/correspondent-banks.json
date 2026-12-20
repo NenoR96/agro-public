@@ -1,0 +1,146 @@
+{
+  "headers": [
+    "CURRENCY",
+    "BANK",
+    "COUNTRY",
+    "SWIFT /BIC"
+  ],
+  "rows": [
+    {
+      "row": [
+        "AUD,CAD,CHF,DKK,NOKSEK GBP,USD,EUR",
+        "Unicredit&nbsp; Bank Austria &nbsp;AG, Vienna",
+        "Austria",
+        "BKAUATWW"
+      ]
+    },
+    {
+      "row": [
+        "USD",
+        "JP Morgan Chase Bank, N.A.New York",
+        "USA",
+        "CHASUS33"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "ING Belgium&nbsp; NV/SA (Formerlz bank BR",
+        "Belgium",
+        "BBRUBEBB"
+      ]
+    },
+    {
+      "row": [
+        "EUR,AUD,CAD,CHF,GBP",
+        "Unicredit&nbsp; Bank&nbsp; AG (Hypovereinsbank)",
+        "Germany",
+        "HYVEDEMM"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Unicredit&nbsp; S.P.A., Milano",
+        "Italy",
+        "UNCRITMM"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Deutsche Bank AG,Frankfurt AM Main",
+        "Germany",
+        "DEUTDEFF"
+      ]
+    },
+    {
+      "row": [
+        "EUR,HRK",
+        "Zagrebacka Banka DD,Zagreb",
+        "Croatia",
+        "ZABAHR2X"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Banka Celje D.D.,Celje",
+        "Slovenia",
+        "SBCESI2X"
+      ]
+    },
+    {
+      "row": [
+        "EUR,RSD",
+        "Unicredit Bbank Srbija A.D.,Beograd",
+        "Serbia",
+        "BACXRSBG"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "BAWAG P.S.K.(Formerly BankFuer Arb.",
+        "Austria",
+        "BAWAATWW"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Komercijalna Banka AD,Beograd",
+        "Serbia",
+        "KOBBRSBG"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Hypo Alpe-Adria-Bank ,Klagenfurt",
+        "Austria",
+        "HAABAT22"
+      ]
+    },
+    {
+      "row": [
+        "EUR",
+        "Commerzbank AG, Frankfurt&nbsp; Am Main",
+        "Germany",
+        "COBADEFF"
+      ]
+    },
+    {
+      "row": [
+        "DKK",
+        "Danske Bank A/S,Copenhagen",
+        "Denmark",
+        "DABADKKK"
+      ]
+    },
+    {
+      "row": [
+        "CHF",
+        "UBS AG Zurich",
+        "Switzerland",
+        "UBSWCHZH80A"
+      ]
+    },
+    {
+      "row": [
+        "SEK",
+        "Skandinaviska Enskilda Banken,Stockholm",
+        "Sweden",
+        "ESSESESS"
+      ]
+    },
+    {
+      "row": [
+        "NOK",
+        "DNB NOR Bank ASA,Oslo",
+        "Norway",
+        "DNBANOKK"
+      ]
+    }
+  ]
+}

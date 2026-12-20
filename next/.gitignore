@@ -1,0 +1,11 @@
+node_modules/
+.next/
+public/assets/
+*.tsbuildinfo
+.env*
+!.env.example
+test-results/
+playwright-report/
+
+.pages-build/
+out/
